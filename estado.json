@@ -2012,7 +2012,8 @@
     "https://www.ewtnnews.com/es/mundo/america/obispos-colombia-adviento-nacion-reconciliada": "procesado",
     "https://www.ewtnnews.com/es/mundo/espana/nuevos-beatos-martires-espanoles-seminaristas": "procesado",
     "https://www.ewtnnews.com/es/mundo/con-el-primer-domingo-de-adviento-inicia-el-nuevo-ano-liturgico-2022-2023": "descartado_palabras",
-    "https://www.ewtnnews.com/es/mundo/cada-29-de-noviembre-se-celebra-a-san-saturnino-obispo-de-tolosa": "procesado"
+    "https://www.ewtnnews.com/es/mundo/cada-29-de-noviembre-se-celebra-a-san-saturnino-obispo-de-tolosa": "procesado",
+    "https://www.ewtnnews.com/es/vaticano/papa-adviento-acallar-ruidos-externos": "descartado_palabras"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
@@ -2031,7 +2032,7 @@
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fb-V3r4wUIT0RTfs5Eq1x/m9h3dSYw\""
+      "etag": "W/\"84fb-9qSo4MUmUo5ikS1FUa4Keyk19aU\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
       "modified": "Sat, 28 Nov 2026 23:01:25 GMT"
@@ -2041,7 +2042,7 @@
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-11-29 03:40",
+    "ultima_pasada_utc": "2026-11-29 12:40",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
