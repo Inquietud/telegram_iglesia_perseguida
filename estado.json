@@ -2013,12 +2013,18 @@
     "https://www.ewtnnews.com/es/mundo/espana/nuevos-beatos-martires-espanoles-seminaristas": "procesado",
     "https://www.ewtnnews.com/es/mundo/con-el-primer-domingo-de-adviento-inicia-el-nuevo-ano-liturgico-2022-2023": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/cada-29-de-noviembre-se-celebra-a-san-saturnino-obispo-de-tolosa": "procesado",
-    "https://www.ewtnnews.com/es/vaticano/papa-adviento-acallar-ruidos-externos": "descartado_palabras"
+    "https://www.ewtnnews.com/es/vaticano/papa-adviento-acallar-ruidos-externos": "descartado_palabras",
+    "https://morningstarnews.org/?p=18628": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/noche-templos-templo-vivo-argentina": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/leon-xiv-comunidad-reza-corazones": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/universidad-publica-chiclayo-leon-xiv": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/santa-sede-telecomunicaciones-dignidad-humana": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/peru-niega-capitan-pilotara-helicoptero-papa-leon-xiv": "descartado_palabras"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
-      "etag": "W/\"314551b8345fd830347b72fa7c718d81\"",
-      "modified": "Thu, 26 Nov 2026 16:03:35 GMT"
+      "etag": "W/\"4b1b22e4c1628822776c3b34407963bd\"",
+      "modified": "Sun, 29 Nov 2026 20:04:11 GMT"
     },
     "https://persecution.org/feed/": {
       "etag": "\"f0ad6d79d78aa78d2865185f52fcf7b4\"",
@@ -2032,7 +2038,7 @@
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fb-9qSo4MUmUo5ikS1FUa4Keyk19aU\""
+      "etag": "W/\"84fb-KqnYhH1wKG9UTNzBwihxmPHa6Lc\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
       "modified": "Sat, 28 Nov 2026 23:01:25 GMT"
@@ -2042,7 +2048,7 @@
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-11-29 12:40",
+    "ultima_pasada_utc": "2026-11-29 20:57",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
