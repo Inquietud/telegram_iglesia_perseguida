@@ -2020,7 +2020,10 @@
     "https://www.ewtnnews.com/es/mundo/america/universidad-publica-chiclayo-leon-xiv": "descartado_palabras",
     "https://www.ewtnnews.com/es/vaticano/santa-sede-telecomunicaciones-dignidad-humana": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/america/peru-niega-capitan-pilotara-helicoptero-papa-leon-xiv": "descartado_palabras",
-    "https://www.ewtnnews.com/es/mundo/america/obispos-mexico-congreso-elecciones-2027": "descartado_palabras"
+    "https://www.ewtnnews.com/es/mundo/america/obispos-mexico-congreso-elecciones-2027": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/friedrich-merz-papa-leon-xiv-guerra-ucrania": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/cada-30-de-noviembre-se-celebra-a-san-andres-apostol-el-primero-entre-los-llamados-por-jesus": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/espana/leon-xiv-fertilidad-natural-naprotecnologia": "descartado_palabras"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
@@ -2032,14 +2035,14 @@
       "modified": "Sun, 29 Nov 2026 00:29:17 GMT"
     },
     "https://www.opendoorsuk.org/feed/": {
-      "etag": "\"66837c30226ef34f80242098f8cdc77e\"",
-      "modified": "Fri, 27 Nov 2026 16:35:22 GMT"
+      "etag": "\"f8472b9872b843410a5cbb12e4ed63aa\"",
+      "modified": "Mon, 30 Nov 2026 11:24:11 GMT"
     },
     "https://releaseinternational.org/feed/": {
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fb-e6gFsYmhZqk96jrxLd8l3ROHbpE\""
+      "etag": "W/\"84fb-1+ATh52lKtjyhAug2ysqRWXV1aM\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
       "modified": "Sat, 28 Nov 2026 23:01:25 GMT"
@@ -2049,7 +2052,7 @@
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-11-30 02:37",
+    "ultima_pasada_utc": "2026-11-30 12:20",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
