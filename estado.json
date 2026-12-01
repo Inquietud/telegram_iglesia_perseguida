@@ -2023,36 +2023,50 @@
     "https://www.ewtnnews.com/es/mundo/america/obispos-mexico-congreso-elecciones-2027": "descartado_palabras",
     "https://www.ewtnnews.com/es/vaticano/friedrich-merz-papa-leon-xiv-guerra-ucrania": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/cada-30-de-noviembre-se-celebra-a-san-andres-apostol-el-primero-entre-los-llamados-por-jesus": "descartado_palabras",
-    "https://www.ewtnnews.com/es/mundo/espana/leon-xiv-fertilidad-natural-naprotecnologia": "descartado_palabras"
+    "https://www.ewtnnews.com/es/mundo/espana/leon-xiv-fertilidad-natural-naprotecnologia": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/ecuador-narcisa-jesus-cristo-rey": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vida-y-familia/arquidiocesis-mexico-dignidad-vida-humana": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/manto-virgen-carmen-voluntarias-chile": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vida-y-familia/experto-mexico-preparacion-matrimonio-charlas": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/obispo-baez-adviento-pasion-bien": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/obispos-bolivianos-preocupaciones-leon-xiv": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/arquidiocesis-de-bogota-ordenacion-sacerdotes": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/espana/obispos-elecciones-honestidad-eficacia-espana": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/disputa-por-correos-de-lider-federal-de-eeuu-plantea-preguntas-sobre-una-iglesia-estatal": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/papa-adoracion-santisimo-corpus-christi": "descartado_palabras",
+    "https://persecution.org/?p=4496650": "procesado",
+    "https://persecution.org/?p=4496644": "procesado",
+    "https://persecution.org/?p=4496641": "procesado",
+    "https://morningstarnews.org/?p=18634": "procesado"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
-      "etag": "W/\"4b1b22e4c1628822776c3b34407963bd\"",
-      "modified": "Sun, 29 Nov 2026 20:04:11 GMT"
+      "etag": "W/\"135cc82e97729c8b3aa3505d30859b5f\"",
+      "modified": "Mon, 30 Nov 2026 17:41:50 GMT"
     },
     "https://persecution.org/feed/": {
-      "etag": "\"f0ad6d79d78aa78d2865185f52fcf7b4\"",
-      "modified": "Sun, 29 Nov 2026 00:29:17 GMT"
+      "etag": "\"56d5c88c7d1aa40146767e9c1145e976\"",
+      "modified": "Tue, 01 Dec 2026 01:21:11 GMT"
     },
     "https://www.opendoorsuk.org/feed/": {
-      "etag": "\"f8472b9872b843410a5cbb12e4ed63aa\"",
-      "modified": "Mon, 30 Nov 2026 11:24:11 GMT"
+      "etag": "\"0be14a140ae93c70857ebccd181f33da\"",
+      "modified": "Mon, 30 Nov 2026 16:27:09 GMT"
     },
     "https://releaseinternational.org/feed/": {
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fb-1+ATh52lKtjyhAug2ysqRWXV1aM\""
+      "etag": "W/\"84fa-/Z5K+UeaqzwojM4AdMFwkvOi/zk\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
-      "modified": "Sat, 28 Nov 2026 23:01:25 GMT"
+      "modified": "Tue, 01 Dec 2026 02:46:06 GMT"
     }
   },
   "pendientes": {},
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-11-30 12:20",
+    "ultima_pasada_utc": "2026-12-01 02:52",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
@@ -2061,6 +2075,6 @@
     "updates_recibidos": 0,
     "pulsaciones": [],
     "mensajes": [],
-    "publicados_ultima_pasada": 1
+    "publicados_ultima_pasada": 4
   }
 }
