@@ -2037,36 +2037,47 @@
     "https://persecution.org/?p=4496650": "procesado",
     "https://persecution.org/?p=4496644": "procesado",
     "https://persecution.org/?p=4496641": "procesado",
-    "https://morningstarnews.org/?p=18634": "procesado"
+    "https://morningstarnews.org/?p=18634": "procesado",
+    "https://www.ewtnnews.com/es/mundo/america/sacerdote-minecraft-evangeliza-derecho-canonico": "descartado_palabras",
+    "https://www.ewtnnews.com/es/eventos/calendario-liturgico-diciembre-2026": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/leon-xiv-piura-tumbes-lluvias": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/vaticano-vietnam-visita-leon-xiv": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/obispado-castrense-argentina-jubileo-puentes": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/intencion-de-oracion-del-papa-leon-xiv-para-diciembre": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/gobierno-de-colombia-proyecto-de-ley-para-prohibir-cambio-de-sexo-en-menores": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/por-que-el-vaticano-reconoce-los-matrimonios-ortodoxos-y-no-los-de-la-fraternidad-san-pio-x": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/espana/comboniano-reabre-aulas-jartum-sudan": "descartado_palabras",
+    "https://persecution.org/?p=4496656": "procesado",
+    "https://morningstarnews.org/?p=18651": "procesado"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
-      "etag": "W/\"135cc82e97729c8b3aa3505d30859b5f\"",
-      "modified": "Mon, 30 Nov 2026 17:41:50 GMT"
+      "etag": "W/\"1acc71f4c9ce78534bf8914d19f5419d\"",
+      "modified": "Tue, 01 Dec 2026 17:38:19 GMT"
     },
     "https://persecution.org/feed/": {
-      "etag": "\"56d5c88c7d1aa40146767e9c1145e976\"",
-      "modified": "Tue, 01 Dec 2026 01:21:11 GMT"
+      "etag": "\"1c70bad4ac804291515c14341f8249d7\"",
+      "modified": "Tue, 01 Dec 2026 19:24:06 GMT"
     },
     "https://www.opendoorsuk.org/feed/": {
-      "etag": "\"0be14a140ae93c70857ebccd181f33da\"",
-      "modified": "Mon, 30 Nov 2026 16:27:09 GMT"
+      "etag": "\"4a5ff72e3e0aff2db3dea9093607cc35\"",
+      "modified": "Tue, 01 Dec 2026 16:48:55 GMT"
     },
     "https://releaseinternational.org/feed/": {
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fa-/Z5K+UeaqzwojM4AdMFwkvOi/zk\""
+      "etag": "W/\"84fa-Rvmy+sPYCJgj2WxYATj4rMyCzxk\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
-      "modified": "Tue, 01 Dec 2026 02:46:06 GMT"
+      "modified": "Tue, 01 Dec 2026 20:21:47 GMT"
     }
   },
   "pendientes": {},
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-01 02:52",
+    "ultima_pasada_utc": "2026-12-01 20:26",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
@@ -2075,6 +2086,6 @@
     "updates_recibidos": 0,
     "pulsaciones": [],
     "mensajes": [],
-    "publicados_ultima_pasada": 4
+    "publicados_ultima_pasada": 2
   }
 }
