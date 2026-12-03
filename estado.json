@@ -2060,7 +2060,18 @@
     "https://www.ewtnnews.com/es/mundo/cada-2-de-diciembre-se-celebra-a-santa-bibiana-patrona-de-los-que-sufren-epilepsia-y-dolores-graves": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/end-titular": "procesado",
     "https://www.ewtnnews.com/es/mundo/medio-oriente/enviado-cristiano-israeli-promete-justicia-tras-ataques-de-colonos-a-iglesias-catolicas": "procesado",
-    "https://persecution.org/?p=4496668": "procesado"
+    "https://persecution.org/?p=4496668": "procesado",
+    "https://www.ewtnnews.com/es/mundo/america/luna-eikar-canta-navidad-jesus": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/espana/opus-dei-oficina-mundial-abusos": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/europa/reino-unido-supera-los-300-mil-abortos-en-2024": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/historia-de-la-reliquia-del-brazo-de-san-francisco-javier-en-roma": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/10-hermosas-amistades-de-santos-en-la-historia-de-la-iglesia": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/fecha-beatificacion-empresario-enrique-shaw": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/iglesia-chile-cultura-cuidado-orientaciones": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/dicasterio-vaticano-expedientes-abusos-2025": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/espana/navidad-cesta-monasticos-leon-xiv": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/iglesia-europa-ataques-cristianos-cisjordania": "procesado",
+    "https://persecution.org/?p=4496682": "procesado"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
@@ -2068,28 +2079,28 @@
       "modified": "Tue, 01 Dec 2026 17:38:19 GMT"
     },
     "https://persecution.org/feed/": {
-      "etag": "\"239d38587885f18102b09cab6f7337af\"",
-      "modified": "Wed, 02 Dec 2026 00:59:00 GMT"
+      "etag": "\"2226376f0cb48b8adcc00948af74652e\"",
+      "modified": "Thu, 03 Dec 2026 14:56:37 GMT"
     },
     "https://www.opendoorsuk.org/feed/": {
-      "etag": "\"2f00a11574ff6df1d7a151e713e522d8\"",
-      "modified": "Wed, 02 Dec 2026 12:11:02 GMT"
+      "etag": "\"b8fa84a9b5956e217c9249021fcb4333\"",
+      "modified": "Thu, 03 Dec 2026 15:15:42 GMT"
     },
     "https://releaseinternational.org/feed/": {
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fa-2VUfNTPJUC7G7T+YaM4cK/23eHM\""
+      "etag": "W/\"84fa-7spAkTc0KMnVRaQnNUcwL/iWxKg\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
-      "modified": "Wed, 02 Dec 2026 16:21:54 GMT"
+      "modified": "Thu, 03 Dec 2026 18:21:56 GMT"
     }
   },
   "pendientes": {},
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-02 16:22",
+    "ultima_pasada_utc": "2026-12-03 18:22",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
@@ -2098,6 +2109,6 @@
     "updates_recibidos": 0,
     "pulsaciones": [],
     "mensajes": [],
-    "publicados_ultima_pasada": 3
+    "publicados_ultima_pasada": 2
   }
 }
