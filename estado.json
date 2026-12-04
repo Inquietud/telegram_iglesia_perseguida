@@ -2081,7 +2081,17 @@
     "https://www.ewtnnews.com/es/vaticano/leon-xiv-homenaje-inmaculada-roma": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/7-respuestas-a-las-preguntas-mas-comunes-sobre-el-adviento-2022": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/america/rio-gallegos-espera-a-mas-de-80-000-fieles-en-la-peregrinacion-a-nuestra-senora-de-gueer-aike": "descartado_palabras",
-    "https://www.ewtnnews.com/es/mundo/cristiano-navidad-ataques-iglesias-cisjordania": "procesado"
+    "https://www.ewtnnews.com/es/mundo/cristiano-navidad-ataques-iglesias-cisjordania": "procesado",
+    "https://www.ewtnnews.com/es/vaticano/migracion-narcotrafico-neopentecostal-obispos-guatemaltecos": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/espana/prisas-programa-educativo-movil-ninos": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/papa-remocion-patriarcas-sirio-armenio": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/predicacion-adviento-curia-mujeres-biblia": "descartado_palabras",
+    "https://www.ewtnnews.com/es/eventos/ensenanzas-virgen-maria-vivir-adviento": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/aborto-estados-unidos": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/predicacion-adviento-papa-dios-precede": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/encuesta-navidad-estados-unidos": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/oracion-familiar-para-el-segundo-domingo-de-adviento": "descartado_palabras",
+    "https://persecution.org/?p=4496689": "procesado"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
@@ -2089,8 +2099,8 @@
       "modified": "Thu, 03 Dec 2026 20:06:01 GMT"
     },
     "https://persecution.org/feed/": {
-      "etag": "\"2226376f0cb48b8adcc00948af74652e\"",
-      "modified": "Thu, 03 Dec 2026 14:56:37 GMT"
+      "etag": "\"2e0f8792233d98e7a047b2c0fdfbbd69\"",
+      "modified": "Fri, 04 Dec 2026 18:09:15 GMT"
     },
     "https://www.opendoorsuk.org/feed/": {
       "etag": "\"18436cc4b80d4283fa4be04430702a85\"",
@@ -2100,17 +2110,17 @@
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fa-29DUJDsv6hyFumZls5jluLsMAqg\""
+      "etag": "W/\"84fa-3P25kwEJLE17DpAxzOnWaAr3+PQ\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
-      "modified": "Fri, 04 Dec 2026 09:39:16 GMT"
+      "modified": "Fri, 04 Dec 2026 18:23:31 GMT"
     }
   },
   "pendientes": {},
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-04 09:46",
+    "ultima_pasada_utc": "2026-12-04 18:28",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
