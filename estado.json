@@ -2111,7 +2111,10 @@
     "https://www.ewtnnews.com/es/mundo/cada-5-de-diciembre-se-celebra-a-san-sabas-de-capadocia-el-que-hizo-brotar-santos-en-el-desierto": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/america/8-formas-de-vivir-el-adviento-2023-como-un-tiempo-de-gracia": "descartado_palabras",
     "https://www.ewtnnews.com/es/vaticano/navidad-papa-leon-concierto-pobres": "descartado_palabras",
-    "https://www.ewtnnews.com/es/mundo/fallece-dengue-simeon-gonzales-cruzado": "descartado_palabras"
+    "https://www.ewtnnews.com/es/mundo/fallece-dengue-simeon-gonzales-cruzado": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/cada-6-de-diciembre-se-celebra-a-san-nicolas-patrono-de-los-ninos-y-ejemplo-de-generosidad": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/segundo-domingo-de-adviento-y-todos-veran-la-salvacion-de-dios": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/peregrinacion-esperanza-caos-enfrentamientos-coromoto": "descartado_palabras"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
@@ -2130,7 +2133,7 @@
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fa-tCIkItcOtpr6pHB/3FbYxDmijuA\""
+      "etag": "W/\"84fa-Bq5Zt+aPF1JcHpjrgnLEkxQP7Lc\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
       "modified": "Fri, 04 Dec 2026 18:23:31 GMT"
@@ -2140,7 +2143,7 @@
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-06 00:14",
+    "ultima_pasada_utc": "2026-12-06 07:49",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
