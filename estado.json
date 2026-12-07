@@ -2118,7 +2118,17 @@
     "https://www.ewtnnews.com/es/vaticano/leon-xiv-civiles-ucrania-gaza": "descartado_palabras",
     "https://www.ewtnnews.com/es/vaticano/papa-leon-xiv-camino-senor": "descartado_palabras",
     "https://www.ewtnnews.com/es/vaticano/papa-leon-xiv-conversion-esperanza": "descartado_palabras",
-    "https://www.ewtnnews.com/es/mundo/africa/armados-matan-cristianos-plateau-nigeria": "procesado"
+    "https://www.ewtnnews.com/es/mundo/africa/armados-matan-cristianos-plateau-nigeria": "procesado",
+    "https://www.ewtnnews.com/es/mundo/africa/obispo-confirma-cristianos-decapitados-mozambique": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/uruguay-modo-leon-visita-papa": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/espana/zambomba-jerez-villancicos-flamenco-navidad": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/actriz-zhaleh-chosen-santa-veronica": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/papa-leon-xiv-paz-mal": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/iglesia-mexico-religiosa-vicentina-desaparecida": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/en-vivo-vaticano-lourdes-actividades-fiesta-inmaculada": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/espana/arzobispo-sevilla-piedad-popular-iglesia": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/leon-xiv-croacia-eslovenia-2027": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/leon-xiv-familias-desaparecidos-mexico": "descartado_palabras"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
@@ -2126,18 +2136,18 @@
       "modified": "Thu, 03 Dec 2026 20:06:01 GMT"
     },
     "https://persecution.org/feed/": {
-      "etag": "\"11e6f2ba0c102e7ee5ef10108b6760d3\"",
-      "modified": "Sat, 05 Dec 2026 00:17:22 GMT"
+      "etag": "\"f8293b9628f668a1cbb3f16064c0ec3d\"",
+      "modified": "Mon, 07 Dec 2026 04:53:27 GMT"
     },
     "https://www.opendoorsuk.org/feed/": {
-      "etag": "\"18436cc4b80d4283fa4be04430702a85\"",
-      "modified": "Fri, 04 Dec 2026 09:11:41 GMT"
+      "etag": "\"127d12fb4bb9152c39f8829ddba2788d\"",
+      "modified": "Mon, 07 Dec 2026 15:24:44 GMT"
     },
     "https://releaseinternational.org/feed/": {
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fa-rXMVRXccSkh3CYSDpPKExChBdqA\""
+      "etag": "W/\"84fa-4c5lSxBQImsdL6i3+i3Zr/4i7Gg\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
       "modified": "Mon, 07 Dec 2026 04:00:27 GMT"
@@ -2147,7 +2157,7 @@
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-07 04:10",
+    "ultima_pasada_utc": "2026-12-07 15:31",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
