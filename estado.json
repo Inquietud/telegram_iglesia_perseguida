@@ -2117,7 +2117,8 @@
     "https://www.ewtnnews.com/es/mundo/america/peregrinacion-esperanza-caos-enfrentamientos-coromoto": "descartado_palabras",
     "https://www.ewtnnews.com/es/vaticano/leon-xiv-civiles-ucrania-gaza": "descartado_palabras",
     "https://www.ewtnnews.com/es/vaticano/papa-leon-xiv-camino-senor": "descartado_palabras",
-    "https://www.ewtnnews.com/es/vaticano/papa-leon-xiv-conversion-esperanza": "descartado_palabras"
+    "https://www.ewtnnews.com/es/vaticano/papa-leon-xiv-conversion-esperanza": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/africa/armados-matan-cristianos-plateau-nigeria": "procesado"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
@@ -2136,17 +2137,17 @@
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fa-6ryxE170oS34nY3r8dx38YkeUek\""
+      "etag": "W/\"84fa-rXMVRXccSkh3CYSDpPKExChBdqA\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
-      "modified": "Fri, 04 Dec 2026 18:23:31 GMT"
+      "modified": "Mon, 07 Dec 2026 04:00:27 GMT"
     }
   },
   "pendientes": {},
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-06 22:58",
+    "ultima_pasada_utc": "2026-12-07 04:10",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
