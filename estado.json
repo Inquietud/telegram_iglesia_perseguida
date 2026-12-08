@@ -2128,36 +2128,49 @@
     "https://www.ewtnnews.com/es/mundo/en-vivo-vaticano-lourdes-actividades-fiesta-inmaculada": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/espana/arzobispo-sevilla-piedad-popular-iglesia": "descartado_palabras",
     "https://www.ewtnnews.com/es/vaticano/leon-xiv-croacia-eslovenia-2027": "descartado_palabras",
-    "https://www.ewtnnews.com/es/mundo/america/leon-xiv-familias-desaparecidos-mexico": "descartado_palabras"
+    "https://www.ewtnnews.com/es/mundo/america/leon-xiv-familias-desaparecidos-mexico": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/adn-nicaraguense-mariano-brenes-griteria": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/dios-consolarnos-obispo-baez-nicaragua": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/7-datos-interesantes-sobre-la-inmaculada-concepcion": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/fe-esperanza-virgen-carmen-antartida": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/encienden-arbol-navidad-pesebre-vaticano": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/procesion-antorchas-santuario-lourdes-inmaculada": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/notre-dame-vidrieras-pentecostes-polemica": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/papa-leon-xiv-carta-visita-apostolica-argentina": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/leon-xiv-embajador-austria-credenciales": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/sacerdote-mexicano-ataque-drones-explosivos": "procesado",
+    "https://persecution.org/?p=4496708": "procesado",
+    "https://persecution.org/?p=4496703": "procesado",
+    "https://morningstarnews.org/?p=18661": "procesado"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
-      "etag": "W/\"2b15774aba1761236d1619b01678c911\"",
-      "modified": "Thu, 03 Dec 2026 20:06:01 GMT"
+      "etag": "W/\"9bd3aeba90269acf088d11977948cdf7\"",
+      "modified": "Mon, 07 Dec 2026 17:02:14 GMT"
     },
     "https://persecution.org/feed/": {
-      "etag": "\"f8293b9628f668a1cbb3f16064c0ec3d\"",
-      "modified": "Mon, 07 Dec 2026 04:53:27 GMT"
+      "etag": "\"8fa4e2f521e35bb1b4ad8217fc23a618\"",
+      "modified": "Mon, 07 Dec 2026 21:07:25 GMT"
     },
     "https://www.opendoorsuk.org/feed/": {
-      "etag": "\"127d12fb4bb9152c39f8829ddba2788d\"",
-      "modified": "Mon, 07 Dec 2026 15:24:44 GMT"
+      "etag": "\"35268e07303039183736cfe9c534eb3a\"",
+      "modified": "Mon, 07 Dec 2026 16:45:01 GMT"
     },
     "https://releaseinternational.org/feed/": {
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fa-4c5lSxBQImsdL6i3+i3Zr/4i7Gg\""
+      "etag": "W/\"84fa-sxTfTn5NgtJjQEOU70YoW7LU/YU\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
-      "modified": "Mon, 07 Dec 2026 04:00:27 GMT"
+      "modified": "Tue, 08 Dec 2026 04:31:20 GMT"
     }
   },
   "pendientes": {},
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-07 15:31",
+    "ultima_pasada_utc": "2026-12-08 04:37",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
@@ -2166,6 +2179,6 @@
     "updates_recibidos": 0,
     "pulsaciones": [],
     "mensajes": [],
-    "publicados_ultima_pasada": 1
+    "publicados_ultima_pasada": 4
   }
 }
