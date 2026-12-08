@@ -2141,7 +2141,17 @@
     "https://www.ewtnnews.com/es/mundo/america/sacerdote-mexicano-ataque-drones-explosivos": "procesado",
     "https://persecution.org/?p=4496708": "procesado",
     "https://persecution.org/?p=4496703": "procesado",
-    "https://morningstarnews.org/?p=18661": "procesado"
+    "https://morningstarnews.org/?p=18661": "procesado",
+    "https://www.ewtnnews.com/es/mundo/america/fieles-celebran-virgen-guadalupe-procesion": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/deva-cassel-maria-zero-ad-monica-bellucci": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/espana/valentin-aparicio-cruzada-pelear-cruz": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/pelicula-zero-ad-nacimiento-cristo": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/un-8-de-diciembre-san-jose-fue-proclamado-patrono-de-la-iglesia-universal": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/cada-8-de-diciembre-se-celebra-a-la-virgen-desatanudos-la-inmaculada-que-desata-problemas-y-males": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/cada-8-de-diciembre-celebramos-la-solemnidad-de-la-inmaculada-concepcion": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/alcalde-frances-defiende-belen-ayuntamiento": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/leon-xiv-maria-inmaculada-libertad": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/capilla-musical-honra-virgen-cantos": "descartado_palabras"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
@@ -2153,24 +2163,24 @@
       "modified": "Mon, 07 Dec 2026 21:07:25 GMT"
     },
     "https://www.opendoorsuk.org/feed/": {
-      "etag": "\"35268e07303039183736cfe9c534eb3a\"",
-      "modified": "Mon, 07 Dec 2026 16:45:01 GMT"
+      "etag": "\"af303f3b7160b8450e4ea9f341df332d\"",
+      "modified": "Tue, 08 Dec 2026 14:37:30 GMT"
     },
     "https://releaseinternational.org/feed/": {
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fa-sxTfTn5NgtJjQEOU70YoW7LU/YU\""
+      "etag": "W/\"84fa-fEbkF6UJa6Yp8xvLSkZF3KUlvzk\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
-      "modified": "Tue, 08 Dec 2026 04:31:20 GMT"
+      "modified": "Tue, 08 Dec 2026 15:43:48 GMT"
     }
   },
   "pendientes": {},
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-08 04:37",
+    "ultima_pasada_utc": "2026-12-08 15:57",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
