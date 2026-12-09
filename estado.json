@@ -2164,7 +2164,15 @@
     "https://www.ewtnnews.com/es/mundo/politicos-felicitan-redes-inmaculada-concepcion": "descartado_palabras",
     "https://persecution.org/?p=4496715": "procesado",
     "https://www.ewtnnews.com/es/mundo/europa/obispos-franceses-piden-reconocer-la-dimension-religiosa-del-ataque-terrorista-de-niza-de-2020": "procesado",
-    "https://www.ewtnnews.com/es/mundo/america/obispo-pide-que-guerras-no-marquen-navidad-de-colombia": "procesado"
+    "https://www.ewtnnews.com/es/mundo/america/obispo-pide-que-guerras-no-marquen-navidad-de-colombia": "procesado",
+    "https://www.ewtnnews.com/es/vaticano/papa-respalda-pequenos-agricultores-empresas": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/arzobispos-carta-reconocimiento-ia-persona": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vida-y-familia/obispos-irlandeses-espera-aborto-vidas": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/leon-xiv-navidad-vaticano-tradiciones": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/cada-9-de-diciembre-se-celebra-a-san-juan-diego-el-vidente-de-la-virgen-de-guadalupe": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/cada-9-de-diciembre-se-celebra-a-santa-narcisa-de-jesus-dedicada-a-la-costura-y-a-la-oracion": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/misas-reparacion-profanacion-basilica-coromoto": "procesado",
+    "https://www.ewtnnews.com/es/mundo/africa/comision-catolica-ayuda-nigeria": "procesado"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
@@ -2176,24 +2184,24 @@
       "modified": "Tue, 08 Dec 2026 23:01:21 GMT"
     },
     "https://www.opendoorsuk.org/feed/": {
-      "etag": "\"05e46d01a9ce4c4aa12ed8426204a1b1\"",
-      "modified": "Tue, 08 Dec 2026 16:59:27 GMT"
+      "etag": "\"e332dccfadcd246266a04915c4d398e7-gzip\"",
+      "modified": "Wed, 09 Dec 2026 11:57:30 GMT"
     },
     "https://releaseinternational.org/feed/": {
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fa-HnULaFKjif1A/La+5/nOzhLuZrA\""
+      "etag": "W/\"84fa-5cXeIddQQKvQn2A+s/nDQsAxwH8\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
-      "modified": "Wed, 09 Dec 2026 01:46:44 GMT"
+      "modified": "Wed, 09 Dec 2026 13:39:35 GMT"
     }
   },
   "pendientes": {},
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-09 01:46",
+    "ultima_pasada_utc": "2026-12-09 13:46",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
@@ -2202,6 +2210,6 @@
     "updates_recibidos": 0,
     "pulsaciones": [],
     "mensajes": [],
-    "publicados_ultima_pasada": 3
+    "publicados_ultima_pasada": 2
   }
 }
