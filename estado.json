@@ -2151,7 +2151,20 @@
     "https://www.ewtnnews.com/es/mundo/cada-8-de-diciembre-celebramos-la-solemnidad-de-la-inmaculada-concepcion": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/alcalde-frances-defiende-belen-ayuntamiento": "descartado_palabras",
     "https://www.ewtnnews.com/es/vaticano/leon-xiv-maria-inmaculada-libertad": "descartado_palabras",
-    "https://www.ewtnnews.com/es/mundo/capilla-musical-honra-virgen-cantos": "descartado_palabras"
+    "https://www.ewtnnews.com/es/mundo/capilla-musical-honra-virgen-cantos": "descartado_palabras",
+    "https://persecution.org/?p=4496727": "descartado_palabras",
+    "https://persecution.org/?p=4496722": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/colombia-diocesis-sonsonrionegro-asesinato-atrio-santuario-maria-auxiliadora": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/soledad-pastorutti-alma-misionera-solidarios": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/uruguay-impacto-visita-leon-xiv": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/iglesia-historica-reabre-inmaculada-concepcion": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/lourdes-inmaculada-maria-acompana-sufrimiento": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/concierto-athenas-patricia-sosa-coro": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/leon-xiv-inmaculada-paz-ninos": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/politicos-felicitan-redes-inmaculada-concepcion": "descartado_palabras",
+    "https://persecution.org/?p=4496715": "procesado",
+    "https://www.ewtnnews.com/es/mundo/europa/obispos-franceses-piden-reconocer-la-dimension-religiosa-del-ataque-terrorista-de-niza-de-2020": "procesado",
+    "https://www.ewtnnews.com/es/mundo/america/obispo-pide-que-guerras-no-marquen-navidad-de-colombia": "procesado"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
@@ -2159,28 +2172,28 @@
       "modified": "Mon, 07 Dec 2026 17:02:14 GMT"
     },
     "https://persecution.org/feed/": {
-      "etag": "\"8fa4e2f521e35bb1b4ad8217fc23a618\"",
-      "modified": "Mon, 07 Dec 2026 21:07:25 GMT"
+      "etag": "\"7015b731ff9daf56c256761ea3ba76ee\"",
+      "modified": "Tue, 08 Dec 2026 23:01:21 GMT"
     },
     "https://www.opendoorsuk.org/feed/": {
-      "etag": "\"af303f3b7160b8450e4ea9f341df332d\"",
-      "modified": "Tue, 08 Dec 2026 14:37:30 GMT"
+      "etag": "\"05e46d01a9ce4c4aa12ed8426204a1b1\"",
+      "modified": "Tue, 08 Dec 2026 16:59:27 GMT"
     },
     "https://releaseinternational.org/feed/": {
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fa-fEbkF6UJa6Yp8xvLSkZF3KUlvzk\""
+      "etag": "W/\"84fa-HnULaFKjif1A/La+5/nOzhLuZrA\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
-      "modified": "Tue, 08 Dec 2026 15:43:48 GMT"
+      "modified": "Wed, 09 Dec 2026 01:46:44 GMT"
     }
   },
   "pendientes": {},
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-08 15:57",
+    "ultima_pasada_utc": "2026-12-09 01:46",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
@@ -2189,6 +2202,6 @@
     "updates_recibidos": 0,
     "pulsaciones": [],
     "mensajes": [],
-    "publicados_ultima_pasada": 4
+    "publicados_ultima_pasada": 3
   }
 }
