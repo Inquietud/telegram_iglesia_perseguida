@@ -2172,16 +2172,29 @@
     "https://www.ewtnnews.com/es/mundo/cada-9-de-diciembre-se-celebra-a-san-juan-diego-el-vidente-de-la-virgen-de-guadalupe": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/cada-9-de-diciembre-se-celebra-a-santa-narcisa-de-jesus-dedicada-a-la-costura-y-a-la-oracion": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/america/misas-reparacion-profanacion-basilica-coromoto": "procesado",
-    "https://www.ewtnnews.com/es/mundo/africa/comision-catolica-ayuda-nigeria": "procesado"
+    "https://www.ewtnnews.com/es/mundo/africa/comision-catolica-ayuda-nigeria": "procesado",
+    "https://www.ewtnnews.com/es/mundo/europa/alemania-ley-donacion-de-organos": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/localizan-religiosa-mexicana-desaparecida-jalisco": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/peregrinos-fronteras-virgen-guadalupe-mexico": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/celebran-ciudad-mexicana-inmaculada-dragon": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/obispos-argentinos-ley-apuestas-online": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/primera-comunion-colombia": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/bicigrinos-pedalearon-kilometros-inmaculada-concepcion": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/colombia-arquidiocesis-florencia-sacerdote-internado-en-uci": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/sacerdotes-nicaragua-exilio-olvidados-persecucion": "procesado",
+    "https://www.ewtnnews.com/es/mundo/america/marco-rubio-libertad-religiosa-administracion-trump": "procesado",
+    "https://persecution.org/?p=4496735": "procesado",
+    "https://persecution.org/?p=4496732": "procesado",
+    "https://morningstarnews.org/?p=18668": "procesado"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
-      "etag": "W/\"9bd3aeba90269acf088d11977948cdf7\"",
-      "modified": "Mon, 07 Dec 2026 17:02:14 GMT"
+      "etag": "W/\"234ba932b206e1b0639b20299b12d79d\"",
+      "modified": "Wed, 09 Dec 2026 18:53:24 GMT"
     },
     "https://persecution.org/feed/": {
-      "etag": "\"7015b731ff9daf56c256761ea3ba76ee\"",
-      "modified": "Tue, 08 Dec 2026 23:01:21 GMT"
+      "etag": "\"e42a6c58f05efa86c64d3bcbced1dec0\"",
+      "modified": "Wed, 09 Dec 2026 23:17:04 GMT"
     },
     "https://www.opendoorsuk.org/feed/": {
       "etag": "\"e332dccfadcd246266a04915c4d398e7-gzip\"",
@@ -2191,17 +2204,17 @@
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fa-5cXeIddQQKvQn2A+s/nDQsAxwH8\""
+      "etag": "W/\"84fa-HQ/I4iE1E+0H0iKQs22y7CS8Mi4\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
-      "modified": "Wed, 09 Dec 2026 13:39:35 GMT"
+      "modified": "Thu, 10 Dec 2026 04:43:20 GMT"
     }
   },
   "pendientes": {},
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-09 13:46",
+    "ultima_pasada_utc": "2026-12-10 04:43",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
@@ -2210,6 +2223,6 @@
     "updates_recibidos": 0,
     "pulsaciones": [],
     "mensajes": [],
-    "publicados_ultima_pasada": 2
+    "publicados_ultima_pasada": 5
   }
 }
