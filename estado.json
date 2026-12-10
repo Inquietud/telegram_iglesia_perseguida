@@ -2185,26 +2185,38 @@
     "https://www.ewtnnews.com/es/mundo/america/marco-rubio-libertad-religiosa-administracion-trump": "procesado",
     "https://persecution.org/?p=4496735": "procesado",
     "https://persecution.org/?p=4496732": "procesado",
-    "https://morningstarnews.org/?p=18668": "procesado"
+    "https://morningstarnews.org/?p=18668": "procesado",
+    "https://morningstarnews.org/?p=18677": "descartado_palabras",
+    "https://persecution.org/?p=4496742": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/leon-xiv-futbolistas-roma-lazio": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/verdad-o-mito-10-historias-populares-sobre-la-virgen-de-guadalupe": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/ue-unificar-filiacion-parejas-sexo": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/espana/valladolid-clausuro-ano-jubilar-mogrovejo": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/leon-xiv-relativismo-verdad-consenso": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/obispos-piden-profundizar-comunion-divorciados": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/parolin-europa-principios-cambios-politicos": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/espana/gonzalez-ayuda-reconstruir-templos-venezuela": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/gobierno-estados-unidos-extiende-comision-de-libertad-religiosa": "procesado",
+    "https://www.ewtnnews.com/es/mundo/america/obispo-atentado-presidente-colombiano-abelardo-de-la-espriella": "procesado"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
-      "etag": "W/\"234ba932b206e1b0639b20299b12d79d\"",
-      "modified": "Wed, 09 Dec 2026 18:53:24 GMT"
+      "etag": "W/\"0f377222c6493a8bf2930ab703c812c9\"",
+      "modified": "Thu, 10 Dec 2026 17:37:47 GMT"
     },
     "https://persecution.org/feed/": {
-      "etag": "\"e42a6c58f05efa86c64d3bcbced1dec0\"",
-      "modified": "Wed, 09 Dec 2026 23:17:04 GMT"
+      "etag": "\"1c6d8b108dbd1f716afca521aec76dea\"",
+      "modified": "Thu, 10 Dec 2026 19:48:11 GMT"
     },
     "https://www.opendoorsuk.org/feed/": {
-      "etag": "\"e332dccfadcd246266a04915c4d398e7-gzip\"",
-      "modified": "Wed, 09 Dec 2026 11:57:30 GMT"
+      "etag": "\"0c10f7dea7594869848f046b44ab8b75-gzip\"",
+      "modified": "Thu, 10 Dec 2026 17:15:41 GMT"
     },
     "https://releaseinternational.org/feed/": {
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fa-HQ/I4iE1E+0H0iKQs22y7CS8Mi4\""
+      "etag": "W/\"84fa-4YJGZaSCJW00w3WBhdVVp1DdyTs\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
       "modified": "Thu, 10 Dec 2026 04:43:20 GMT"
@@ -2214,7 +2226,7 @@
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-10 04:43",
+    "ultima_pasada_utc": "2026-12-10 20:20",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
@@ -2223,6 +2235,6 @@
     "updates_recibidos": 0,
     "pulsaciones": [],
     "mensajes": [],
-    "publicados_ultima_pasada": 5
+    "publicados_ultima_pasada": 2
   }
 }
