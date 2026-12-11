@@ -2197,7 +2197,13 @@
     "https://www.ewtnnews.com/es/vaticano/parolin-europa-principios-cambios-politicos": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/espana/gonzalez-ayuda-reconstruir-templos-venezuela": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/america/gobierno-estados-unidos-extiende-comision-de-libertad-religiosa": "procesado",
-    "https://www.ewtnnews.com/es/mundo/america/obispo-atentado-presidente-colombiano-abelardo-de-la-espriella": "procesado"
+    "https://www.ewtnnews.com/es/mundo/america/obispo-atentado-presidente-colombiano-abelardo-de-la-espriella": "procesado",
+    "https://www.ewtnnews.com/es/mundo/cada-11-de-diciembre-se-celebra-a-san-damaso-a-quien-le-debemos-el-gloria-en-la-liturgia": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/oraciones-salud-cardenal-felipe-arizmendi": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/reliquias-san-antonio-padua-mexicana": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/movimiento-cristiano-liberacion-derechos-humanos-cuba": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/medio-oriente/medicos-salvar-recien-nacido-milagro": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/sacerdote-pensilvania-rifa-falsa-corvette": "descartado_palabras"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
@@ -2205,18 +2211,18 @@
       "modified": "Thu, 10 Dec 2026 17:37:47 GMT"
     },
     "https://persecution.org/feed/": {
-      "etag": "\"1c6d8b108dbd1f716afca521aec76dea\"",
-      "modified": "Thu, 10 Dec 2026 19:48:11 GMT"
+      "etag": "\"b3aae9bddb3a9c4155125b6b2c4b9cf4\"",
+      "modified": "Thu, 10 Dec 2026 20:58:49 GMT"
     },
     "https://www.opendoorsuk.org/feed/": {
-      "etag": "\"0c10f7dea7594869848f046b44ab8b75-gzip\"",
-      "modified": "Thu, 10 Dec 2026 17:15:41 GMT"
+      "etag": "\"f05e2bbb09b9eb0640796f8e7befbd19-gzip\"",
+      "modified": "Fri, 11 Dec 2026 10:19:18 GMT"
     },
     "https://releaseinternational.org/feed/": {
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fa-4YJGZaSCJW00w3WBhdVVp1DdyTs\""
+      "etag": "W/\"84fa-cLYSn88M/pE9RfP4FRB3xCRjOSs\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
       "modified": "Thu, 10 Dec 2026 04:43:20 GMT"
@@ -2226,7 +2232,7 @@
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-10 20:20",
+    "ultima_pasada_utc": "2026-12-11 10:28",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
