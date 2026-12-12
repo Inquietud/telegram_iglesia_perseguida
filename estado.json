@@ -2216,7 +2216,15 @@
     "https://www.ewtnnews.com/es/mundo/america/opositores-cubanos-preparan-planes-gobierno-de-transicion": "descartado_palabras",
     "https://persecution.org/?p=4496751": "procesado",
     "https://morningstarnews.org/?p=18681": "procesado",
-    "https://morningstarnews.org/?p=18689": "procesado"
+    "https://morningstarnews.org/?p=18689": "procesado",
+    "https://www.ewtnnews.com/es/mundo/america/leon-xiv-mexico-narcotrafico-paz": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/burke-500-aniversario-virgen-guadalupe": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/caballeros-colon-apariciones-virgen-guadalupe": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/oracion-familiar-para-el-tercer-domingo-de-adviento": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/leon-xiv-unidad-iglesia-division": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/leon-xiv-guadalupe-roma-mensajeros": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/cada-12-de-diciembre-recordamos-a-la-virgen-de-guadalupe-emperatriz-de-america-y-patrona-de-mexico": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/sacerdote-mexicano-atacado-drones-explosivos": "procesado"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
@@ -2235,17 +2243,17 @@
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fa-a6dVRgYn35qmdO/nQp87uUlBoEg\""
+      "etag": "W/\"84fa-Lae38Tdjp7ihXqrq7QJb5L8SdXs\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
-      "modified": "Thu, 10 Dec 2026 04:43:20 GMT"
+      "modified": "Sat, 12 Dec 2026 18:57:06 GMT"
     }
   },
   "pendientes": {},
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-12 03:40",
+    "ultima_pasada_utc": "2026-12-12 18:58",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
@@ -2254,6 +2262,6 @@
     "updates_recibidos": 0,
     "pulsaciones": [],
     "mensajes": [],
-    "publicados_ultima_pasada": 3
+    "publicados_ultima_pasada": 1
   }
 }
