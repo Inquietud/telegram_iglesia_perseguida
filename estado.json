@@ -2203,26 +2203,39 @@
     "https://www.ewtnnews.com/es/mundo/america/reliquias-san-antonio-padua-mexicana": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/america/movimiento-cristiano-liberacion-derechos-humanos-cuba": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/medio-oriente/medicos-salvar-recien-nacido-milagro": "descartado_palabras",
-    "https://www.ewtnnews.com/es/mundo/america/sacerdote-pensilvania-rifa-falsa-corvette": "descartado_palabras"
+    "https://www.ewtnnews.com/es/mundo/america/sacerdote-pensilvania-rifa-falsa-corvette": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/sacerdote-irlandes-misioneros-kenia-muere": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/peregrinan-rodillas-basilica-guadalupe-bendiciones": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/esta-es-la-unica-reliquia-de-la-imagen-original-de-la-virgen-de-guadalupe-fuera-de-mexico": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/pelicula-nacimiento-jesus-lidera-taquilla": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/leon-xiv-milagro-eucaristico-eten": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/leon-xiv-obispos-auxiliares-detroit": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/causa-beatificacion-carlo-casini-provida": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/condolencias-papa-temporal-muertos-paraguay": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/libia-afganistan-jmj-corea-guadalupe": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/opositores-cubanos-preparan-planes-gobierno-de-transicion": "descartado_palabras",
+    "https://persecution.org/?p=4496751": "procesado",
+    "https://morningstarnews.org/?p=18681": "procesado",
+    "https://morningstarnews.org/?p=18689": "procesado"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
-      "etag": "W/\"0f377222c6493a8bf2930ab703c812c9\"",
-      "modified": "Thu, 10 Dec 2026 17:37:47 GMT"
+      "etag": "W/\"d3f068027b35b056217035b164f2c8a4\"",
+      "modified": "Fri, 11 Dec 2026 20:08:00 GMT"
     },
     "https://persecution.org/feed/": {
-      "etag": "\"b3aae9bddb3a9c4155125b6b2c4b9cf4\"",
-      "modified": "Thu, 10 Dec 2026 20:58:49 GMT"
+      "etag": "\"85663c3552b43cc2e3ab07eedb162477\"",
+      "modified": "Sat, 12 Dec 2026 02:27:57 GMT"
     },
     "https://www.opendoorsuk.org/feed/": {
-      "etag": "\"f05e2bbb09b9eb0640796f8e7befbd19-gzip\"",
-      "modified": "Fri, 11 Dec 2026 10:19:18 GMT"
+      "etag": "\"17f03f6a5d98ebd590a5d1a57853518a-gzip\"",
+      "modified": "Fri, 11 Dec 2026 11:31:26 GMT"
     },
     "https://releaseinternational.org/feed/": {
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fa-cLYSn88M/pE9RfP4FRB3xCRjOSs\""
+      "etag": "W/\"84fa-a6dVRgYn35qmdO/nQp87uUlBoEg\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
       "modified": "Thu, 10 Dec 2026 04:43:20 GMT"
@@ -2232,7 +2245,7 @@
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-11 10:28",
+    "ultima_pasada_utc": "2026-12-12 03:40",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
@@ -2241,6 +2254,6 @@
     "updates_recibidos": 0,
     "pulsaciones": [],
     "mensajes": [],
-    "publicados_ultima_pasada": 2
+    "publicados_ultima_pasada": 3
   }
 }
