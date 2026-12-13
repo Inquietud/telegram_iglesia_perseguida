@@ -2224,7 +2224,13 @@
     "https://www.ewtnnews.com/es/vaticano/leon-xiv-unidad-iglesia-division": "descartado_palabras",
     "https://www.ewtnnews.com/es/vaticano/leon-xiv-guadalupe-roma-mensajeros": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/cada-12-de-diciembre-recordamos-a-la-virgen-de-guadalupe-emperatriz-de-america-y-patrona-de-mexico": "descartado_palabras",
-    "https://www.ewtnnews.com/es/mundo/america/sacerdote-mexicano-atacado-drones-explosivos": "procesado"
+    "https://www.ewtnnews.com/es/mundo/america/sacerdote-mexicano-atacado-drones-explosivos": "procesado",
+    "https://www.ewtnnews.com/es/mundo/america/papa-leon-xiv-lider-europa": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/fallecio-wilson-tamayo-lazos-amor-mariano": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/tagle-leon-xiv-nombre-conclave": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/familia-alimenta-peregrinos-guadalupanos-virgen": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/por-que-los-sacerdotes-visten-de-rosa-este-domingo": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/imagen-peregrina-virgen-de-fatima-colombia": "descartado_palabras"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
@@ -2243,17 +2249,17 @@
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fa-Lae38Tdjp7ihXqrq7QJb5L8SdXs\""
+      "etag": "W/\"84fa-n0lr3z0MgX8A7RVbY2f8aFcseCU\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
-      "modified": "Sat, 12 Dec 2026 18:57:06 GMT"
+      "modified": "Sun, 13 Dec 2026 07:56:20 GMT"
     }
   },
   "pendientes": {},
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-12 18:58",
+    "ultima_pasada_utc": "2026-12-13 07:56",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
