@@ -2252,24 +2252,24 @@
       "modified": "Sat, 12 Dec 2026 02:27:57 GMT"
     },
     "https://www.opendoorsuk.org/feed/": {
-      "etag": "\"17f03f6a5d98ebd590a5d1a57853518a-gzip\"",
-      "modified": "Fri, 11 Dec 2026 11:31:26 GMT"
+      "etag": "\"3ca9529129d97e89fe121fd702372a7e-gzip\"",
+      "modified": "Mon, 14 Dec 2026 09:27:17 GMT"
     },
     "https://releaseinternational.org/feed/": {
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fa-gMCwXxmqaxQqwOH1c9ABJOL3+Sk\""
+      "etag": "W/\"84fa-c4lx8yOVcwSNkdOzqdoDyMkN2zk\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
-      "modified": "Sun, 13 Dec 2026 23:35:20 GMT"
+      "modified": "Mon, 14 Dec 2026 11:01:38 GMT"
     }
   },
   "pendientes": {},
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-13 23:41",
+    "ultima_pasada_utc": "2026-12-14 11:01",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
