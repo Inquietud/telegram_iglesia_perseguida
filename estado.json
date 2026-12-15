@@ -2240,26 +2240,39 @@
     "https://www.ewtnnews.com/es/vaticano/papa-vida-honesta-buena-ciudades": "descartado_palabras",
     "https://www.ewtnnews.com/es/vaticano/papa-creara-febrero-7-cardenales": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/cada-13-de-diciembre-celebramos-a-santa-lucia-intercesora-de-quienes-sufren-problemas-de-vision": "descartado_palabras",
-    "https://www.ewtnnews.com/es/mundo/tercer-domingo-de-adviento-el-domingo-de-la-alegria-o-de-gaudete": "descartado_palabras"
+    "https://www.ewtnnews.com/es/mundo/tercer-domingo-de-adviento-el-domingo-de-la-alegria-o-de-gaudete": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/cada-15-de-diciembre-se-celebra-a-santa-maria-crucificada-de-la-rosa": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/parroco-niza-condena-violencia-islamista": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/catholic-wrapped-2026-ano-cifras": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/corte-suprema-de-estados-unidos-diez-mandamientos-en-escuelas-publicas": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/leon-xiv-valorar-silencio-conflictos": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/adviento-bolivia-fe-concreta-vulnerables": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/wilson-tamayo-misas": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/navidad-2024-conoce-el-significado-de-cada-elemento-del-pesebre": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/diplomado-uc-prevenir-abusos": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/miedo-dictadura-nicaragua-iglesia-perseguida": "procesado",
+    "https://persecution.org/?p=4496781": "procesado",
+    "https://persecution.org/?p=4496759": "procesado",
+    "https://morningstarnews.org/?p=18692": "procesado"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
-      "etag": "W/\"d3f068027b35b056217035b164f2c8a4\"",
-      "modified": "Fri, 11 Dec 2026 20:08:00 GMT"
+      "etag": "W/\"10fbed76366962e0cb95ffe549213bd6\"",
+      "modified": "Mon, 14 Dec 2026 17:00:48 GMT"
     },
     "https://persecution.org/feed/": {
-      "etag": "\"85663c3552b43cc2e3ab07eedb162477\"",
-      "modified": "Sat, 12 Dec 2026 02:27:57 GMT"
+      "etag": "W/\"b0679425e16817c89602c95b056f41ac\"",
+      "modified": "Tue, 15 Dec 2026 08:15:50 GMT"
     },
     "https://www.opendoorsuk.org/feed/": {
-      "etag": "\"3ca9529129d97e89fe121fd702372a7e-gzip\"",
-      "modified": "Mon, 14 Dec 2026 09:27:17 GMT"
+      "etag": "\"f89ae15d59e58ae6b5c542098ce180b5-gzip\"",
+      "modified": "Mon, 14 Dec 2026 18:20:11 GMT"
     },
     "https://releaseinternational.org/feed/": {
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fa-c4lx8yOVcwSNkdOzqdoDyMkN2zk\""
+      "etag": "W/\"84fa-/W9HTa+gjQ+EUhk8eGWB9dQihFI\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
       "modified": "Mon, 14 Dec 2026 11:01:38 GMT"
@@ -2269,7 +2282,7 @@
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-14 11:01",
+    "ultima_pasada_utc": "2026-12-15 08:33",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
@@ -2278,6 +2291,6 @@
     "updates_recibidos": 0,
     "pulsaciones": [],
     "mensajes": [],
-    "publicados_ultima_pasada": 1
+    "publicados_ultima_pasada": 4
   }
 }
