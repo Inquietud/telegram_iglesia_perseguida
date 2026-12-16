@@ -2273,7 +2273,18 @@
     "https://www.ewtnnews.com/es/mundo/novena-de-navidad": "descartado_palabras",
     "https://www.ewtnnews.com/es/vaticano/audiencia-leon-xiv-orientalium-ecclesiarum": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/america/juez-condenara-organizaciones-pildoras-abortivas": "procesado",
-    "https://persecution.org/?p=4496797": "procesado"
+    "https://persecution.org/?p=4496797": "procesado",
+    "https://persecution.org/?p=4496807": "descartado_palabras",
+    "https://persecution.org/?p=4495538": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/colombia-mensaje-novena-de-navidad": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/europa/sangre-san-genaro-solida-napoles": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/phoenix-rito-eleccion-estadio-conversos": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/papa-leon-xiv-presidente-israel-isaac-herzog": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/sinodo-respuestas-burnout-depresion-obispos": "descartado_palabras",
+    "https://www.ewtnnews.com/es/eventos/profanan-decapitan-imagen-virgen-lourdes": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/espana/resucite-navidad-combatir-melancolia-arguello": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/cardenal-frances-libertad-religiosa-niza": "procesado",
+    "https://www.ewtnnews.com/es/mundo/america/arzobispo-colombiano-ataque-iglesia": "procesado"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
@@ -2281,18 +2292,18 @@
       "modified": "Tue, 15 Dec 2026 16:51:59 GMT"
     },
     "https://persecution.org/feed/": {
-      "etag": "\"e92fdc8432a8bbf0a1b715fd2629b76a\"",
-      "modified": "Wed, 16 Dec 2026 05:55:08 GMT"
+      "etag": "\"d84565336bff4790817afe92222c536e\"",
+      "modified": "Wed, 16 Dec 2026 22:21:55 GMT"
     },
     "https://www.opendoorsuk.org/feed/": {
-      "etag": "\"0c88459e68fc035b8fe353a54c5201fd-gzip\"",
-      "modified": "Tue, 15 Dec 2026 15:51:36 GMT"
+      "etag": "\"9e967082a72a0132004e98e837a6b841-gzip\"",
+      "modified": "Wed, 16 Dec 2026 15:39:18 GMT"
     },
     "https://releaseinternational.org/feed/": {
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fa-Ug3wKr8VvNUxKGODGdCj4OnjxJ0\""
+      "etag": "W/\"84fa-uE2y9LWdulfAU7XBHdwwBjdsq5s\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
       "modified": "Wed, 16 Dec 2026 15:05:59 GMT"
@@ -2302,7 +2313,7 @@
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-16 15:16",
+    "ultima_pasada_utc": "2026-12-16 22:41",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
