@@ -2265,7 +2265,15 @@
     "https://www.ewtnnews.com/es/mundo/america/arzobispo-de-cali-ordena-doce-sacerdotes": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/america/novena-navidad-compromiso-misionero-pequenos": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/africa/republicanos-trump-nigeria-persecucion-cristianos": "procesado",
-    "https://morningstarnews.org/?p=18696": "procesado"
+    "https://morningstarnews.org/?p=18696": "procesado",
+    "https://www.ewtnnews.com/es/mundo/america/iglesia-ecuador-centros-acopio-inundaciones": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/secreto-confesion-san-jan-sarkander": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/espana/militares-espanoles-sacramentos-iniciacion-cristiana": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/iglesias-orientales-papa-riqueza-importancia": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/novena-de-navidad": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/audiencia-leon-xiv-orientalium-ecclesiarum": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/juez-condenara-organizaciones-pildoras-abortivas": "procesado",
+    "https://persecution.org/?p=4496797": "procesado"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
@@ -2273,8 +2281,8 @@
       "modified": "Tue, 15 Dec 2026 16:51:59 GMT"
     },
     "https://persecution.org/feed/": {
-      "etag": "\"6b33f74700636dbd73f997b10754af44\"",
-      "modified": "Wed, 16 Dec 2026 03:30:12 GMT"
+      "etag": "\"e92fdc8432a8bbf0a1b715fd2629b76a\"",
+      "modified": "Wed, 16 Dec 2026 05:55:08 GMT"
     },
     "https://www.opendoorsuk.org/feed/": {
       "etag": "\"0c88459e68fc035b8fe353a54c5201fd-gzip\"",
@@ -2284,17 +2292,17 @@
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fa-pl1WZKF1okRjlfJemPkYBS6tIYQ\""
+      "etag": "W/\"84fa-Ug3wKr8VvNUxKGODGdCj4OnjxJ0\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
-      "modified": "Wed, 16 Dec 2026 03:56:07 GMT"
+      "modified": "Wed, 16 Dec 2026 15:05:59 GMT"
     }
   },
   "pendientes": {},
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-16 03:56",
+    "ultima_pasada_utc": "2026-12-16 15:16",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
