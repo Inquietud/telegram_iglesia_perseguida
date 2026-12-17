@@ -2299,7 +2299,9 @@
     "https://www.ewtnnews.com/es/mundo/america/oposicion-cubana-union-europea": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/america/concierto-espiritual-papa-leon-xiv": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/espana/leon-xiv-juan-carlos-i": "descartado_palabras",
-    "https://morningstarnews.org/?p=18699": "procesado"
+    "https://morningstarnews.org/?p=18699": "procesado",
+    "https://persecution.org/?p=4496814": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/pedro-caidas-libro-relacion-jesus": "descartado_palabras"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
@@ -2307,8 +2309,8 @@
       "modified": "Thu, 17 Dec 2026 17:24:10 GMT"
     },
     "https://persecution.org/feed/": {
-      "etag": "\"228950d840012967cd88779d91abc840\"",
-      "modified": "Thu, 17 Dec 2026 13:14:23 GMT"
+      "etag": "\"5dc7089753486fe25ac46dfbf8212f2d\"",
+      "modified": "Thu, 17 Dec 2026 22:07:39 GMT"
     },
     "https://www.opendoorsuk.org/feed/": {
       "etag": "\"88a0f114b096e4efa45304c37ace9ab5-gzip\"",
@@ -2318,17 +2320,17 @@
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fa-3vhXdmpqDG62M6U0Z6/xfYRtrRw\""
+      "etag": "W/\"84fa-5BLhz12S5xR3IZxcRSZ2R+yIncA\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
-      "modified": "Thu, 17 Dec 2026 20:22:31 GMT"
+      "modified": "Thu, 17 Dec 2026 23:40:15 GMT"
     }
   },
   "pendientes": {},
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-17 20:27",
+    "ultima_pasada_utc": "2026-12-17 23:49",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
