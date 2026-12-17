@@ -2286,7 +2286,15 @@
     "https://www.ewtnnews.com/es/mundo/cardenal-frances-libertad-religiosa-niza": "procesado",
     "https://www.ewtnnews.com/es/mundo/america/arzobispo-colombiano-ataque-iglesia": "procesado",
     "https://www.ewtnnews.com/es/mundo/america/estudio-muertes-maternas-pildora-abortiva-estados-unidos": "descartado_palabras",
-    "https://www.ewtnnews.com/es/mundo/africa/detienes-siete-sospechosos-masacres-de-cristianos-nigeria": "procesado"
+    "https://www.ewtnnews.com/es/mundo/africa/detienes-siete-sospechosos-masacres-de-cristianos-nigeria": "procesado",
+    "https://www.ewtnnews.com/es/vaticano/papa-prejuicios-adicciones-exito-poder": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/cardenal-pizzaballa-gaza-cristianos-navidad": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/leon-xiv-obispos-polacos-puentes": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/las-7-antifonas-de-adviento-que-se-rezan-la-semana-previa-a-navidad": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/carlos-iii-prohibicion-ministros-catolicos": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/cada-17-de-diciembre-celebramos-a-san-lazaro-el-amigo-que-jesus-resucito-de-entre-los-muertos": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/espana/campana-navidad-fiesta-cumpleanos-invitarle": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/nacimientos-america-latina-conquistan-vaticano": "descartado_palabras"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
@@ -2294,28 +2302,28 @@
       "modified": "Tue, 15 Dec 2026 16:51:59 GMT"
     },
     "https://persecution.org/feed/": {
-      "etag": "\"d84565336bff4790817afe92222c536e\"",
-      "modified": "Wed, 16 Dec 2026 22:21:55 GMT"
+      "etag": "\"228950d840012967cd88779d91abc840\"",
+      "modified": "Thu, 17 Dec 2026 13:14:23 GMT"
     },
     "https://www.opendoorsuk.org/feed/": {
-      "etag": "\"9e967082a72a0132004e98e837a6b841-gzip\"",
-      "modified": "Wed, 16 Dec 2026 15:39:18 GMT"
+      "etag": "\"88a0f114b096e4efa45304c37ace9ab5-gzip\"",
+      "modified": "Thu, 17 Dec 2026 14:18:23 GMT"
     },
     "https://releaseinternational.org/feed/": {
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fa-945mQnf54jRFBUzHCZqoay/A+eg\""
+      "etag": "W/\"84fa-xbxddwxJ72QJG+CVgFS1Bm9UMLc\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
-      "modified": "Thu, 17 Dec 2026 09:10:19 GMT"
+      "modified": "Thu, 17 Dec 2026 15:46:41 GMT"
     }
   },
   "pendientes": {},
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-17 09:19",
+    "ultima_pasada_utc": "2026-12-17 15:56",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
