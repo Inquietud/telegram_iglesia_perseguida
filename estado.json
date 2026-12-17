@@ -2294,12 +2294,17 @@
     "https://www.ewtnnews.com/es/mundo/carlos-iii-prohibicion-ministros-catolicos": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/cada-17-de-diciembre-celebramos-a-san-lazaro-el-amigo-que-jesus-resucito-de-entre-los-muertos": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/espana/campana-navidad-fiesta-cumpleanos-invitarle": "descartado_palabras",
-    "https://www.ewtnnews.com/es/vaticano/nacimientos-america-latina-conquistan-vaticano": "descartado_palabras"
+    "https://www.ewtnnews.com/es/vaticano/nacimientos-america-latina-conquistan-vaticano": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/argentina-legado-papa-francisco-nacimiento": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/oposicion-cubana-union-europea": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/concierto-espiritual-papa-leon-xiv": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/espana/leon-xiv-juan-carlos-i": "descartado_palabras",
+    "https://morningstarnews.org/?p=18699": "procesado"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
-      "etag": "W/\"c7db9fd8d51983323bc1a61a1e8e9c31\"",
-      "modified": "Tue, 15 Dec 2026 16:51:59 GMT"
+      "etag": "W/\"0c55c38a471699945f245ce828e496c2\"",
+      "modified": "Thu, 17 Dec 2026 17:24:10 GMT"
     },
     "https://persecution.org/feed/": {
       "etag": "\"228950d840012967cd88779d91abc840\"",
@@ -2313,17 +2318,17 @@
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fa-xbxddwxJ72QJG+CVgFS1Bm9UMLc\""
+      "etag": "W/\"84fa-3vhXdmpqDG62M6U0Z6/xfYRtrRw\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
-      "modified": "Thu, 17 Dec 2026 15:46:41 GMT"
+      "modified": "Thu, 17 Dec 2026 20:22:31 GMT"
     }
   },
   "pendientes": {},
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-17 15:56",
+    "ultima_pasada_utc": "2026-12-17 20:27",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
