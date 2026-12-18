@@ -2304,7 +2304,16 @@
     "https://www.ewtnnews.com/es/mundo/america/pedro-caidas-libro-relacion-jesus": "descartado_palabras",
     "https://www.ewtnnews.com/es/vaticano/placa-francisco-habitacion-santa-marta": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/america/feria-catolica-proyecto-santisimo-emprendedores": "descartado_palabras",
-    "https://www.ewtnnews.com/es/mundo/africa/iglesia-catolica-estados-unidos-solidaridad-con-cristianos-nigerianos": "procesado"
+    "https://www.ewtnnews.com/es/mundo/africa/iglesia-catolica-estados-unidos-solidaridad-con-cristianos-nigerianos": "procesado",
+    "https://www.ewtnnews.com/es/mundo/llama-belen-luz-cristo-navidad": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/espana/catedral-santiago-altar-ano-santo": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/predicador-papa-dios-valor-peligros": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/sangre-san-genaro-milagro": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/leon-xiv-visitar-parroquias-roma": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/predicacion-adviento-papa-curia-romana": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/talarico-papa-ice-sagrada-familia": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/cada-18-de-diciembre-celebramos-a-la-virgen-de-la-o-amparo-y-proteccion-de-las-mujeres-embarazadas": "descartado_palabras",
+    "https://persecution.org/?p=4496818": "procesado"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
@@ -2312,28 +2321,28 @@
       "modified": "Thu, 17 Dec 2026 17:24:10 GMT"
     },
     "https://persecution.org/feed/": {
-      "etag": "\"5dc7089753486fe25ac46dfbf8212f2d\"",
-      "modified": "Thu, 17 Dec 2026 22:07:39 GMT"
+      "etag": "W/\"5e9a53ff1be8bd426da7adf6a17be11e\"",
+      "modified": "Fri, 18 Dec 2026 16:03:38 GMT"
     },
     "https://www.opendoorsuk.org/feed/": {
-      "etag": "\"88a0f114b096e4efa45304c37ace9ab5-gzip\"",
-      "modified": "Thu, 17 Dec 2026 14:18:23 GMT"
+      "etag": "\"ab784f3c5b57a36c7cb858d7380364d0-gzip\"",
+      "modified": "Fri, 18 Dec 2026 15:18:36 GMT"
     },
     "https://releaseinternational.org/feed/": {
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fa-thqGdfJ6Xg9LYs/+sSKRetCl2jE\""
+      "etag": "W/\"84fa-BkbDIcfhdci9gOnKWRCkThL9W6M\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
-      "modified": "Fri, 18 Dec 2026 09:56:20 GMT"
+      "modified": "Fri, 18 Dec 2026 16:01:10 GMT"
     }
   },
   "pendientes": {},
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-18 09:56",
+    "ultima_pasada_utc": "2026-12-18 16:08",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
