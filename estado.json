@@ -2301,7 +2301,10 @@
     "https://www.ewtnnews.com/es/mundo/espana/leon-xiv-juan-carlos-i": "descartado_palabras",
     "https://morningstarnews.org/?p=18699": "procesado",
     "https://persecution.org/?p=4496814": "descartado_palabras",
-    "https://www.ewtnnews.com/es/mundo/america/pedro-caidas-libro-relacion-jesus": "descartado_palabras"
+    "https://www.ewtnnews.com/es/mundo/america/pedro-caidas-libro-relacion-jesus": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/placa-francisco-habitacion-santa-marta": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/feria-catolica-proyecto-santisimo-emprendedores": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/africa/iglesia-catolica-estados-unidos-solidaridad-con-cristianos-nigerianos": "procesado"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
@@ -2320,17 +2323,17 @@
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fa-5BLhz12S5xR3IZxcRSZ2R+yIncA\""
+      "etag": "W/\"84fa-tgaPGnjCbsCyNVLHepo+5crs6fc\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
-      "modified": "Thu, 17 Dec 2026 23:40:15 GMT"
+      "modified": "Fri, 18 Dec 2026 03:20:55 GMT"
     }
   },
   "pendientes": {},
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-17 23:49",
+    "ultima_pasada_utc": "2026-12-18 03:20",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
