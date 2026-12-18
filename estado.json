@@ -2313,16 +2313,21 @@
     "https://www.ewtnnews.com/es/vaticano/predicacion-adviento-papa-curia-romana": "descartado_palabras",
     "https://www.ewtnnews.com/es/vaticano/talarico-papa-ice-sagrada-familia": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/cada-18-de-diciembre-celebramos-a-la-virgen-de-la-o-amparo-y-proteccion-de-las-mujeres-embarazadas": "descartado_palabras",
-    "https://persecution.org/?p=4496818": "procesado"
+    "https://persecution.org/?p=4496818": "procesado",
+    "https://persecution.org/?p=4496821": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/restauracion-catedrales-basilicas-terremoto-colombia": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/wilson-tamayo-medellin-misa-exequias": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/frases-predicacion-adviento-leon-xiv": "descartado_palabras",
+    "https://morningstarnews.org/?p=18704": "procesado"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
-      "etag": "W/\"0c55c38a471699945f245ce828e496c2\"",
-      "modified": "Thu, 17 Dec 2026 17:24:10 GMT"
+      "etag": "W/\"5f9ed5567968b573cd1aa56ad7656126\"",
+      "modified": "Fri, 18 Dec 2026 20:17:44 GMT"
     },
     "https://persecution.org/feed/": {
-      "etag": "W/\"5e9a53ff1be8bd426da7adf6a17be11e\"",
-      "modified": "Fri, 18 Dec 2026 16:03:38 GMT"
+      "etag": "\"8ee70a074dea6698e3935d135469ec26\"",
+      "modified": "Fri, 18 Dec 2026 16:18:28 GMT"
     },
     "https://www.opendoorsuk.org/feed/": {
       "etag": "\"ab784f3c5b57a36c7cb858d7380364d0-gzip\"",
@@ -2332,17 +2337,17 @@
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fa-BkbDIcfhdci9gOnKWRCkThL9W6M\""
+      "etag": "W/\"84fa-YqatSEYB87b1GTVcVW0bivMJgOw\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
-      "modified": "Fri, 18 Dec 2026 16:01:10 GMT"
+      "modified": "Fri, 18 Dec 2026 20:26:23 GMT"
     }
   },
   "pendientes": {},
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-18 16:08",
+    "ultima_pasada_utc": "2026-12-18 20:32",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
