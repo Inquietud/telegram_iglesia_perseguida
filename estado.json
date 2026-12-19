@@ -2344,17 +2344,17 @@
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fa-OK2vwEVzbhAW4YTRe2jtIkSGMco\""
+      "etag": "W/\"84fa-AJJLa4r4haVSCmnkutwGcU8CTXY\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
-      "modified": "Sat, 19 Dec 2026 04:13:45 GMT"
+      "modified": "Sat, 19 Dec 2026 10:09:42 GMT"
     }
   },
   "pendientes": {},
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-19 04:13",
+    "ultima_pasada_utc": "2026-12-19 10:09",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
