@@ -2322,7 +2322,10 @@
     "https://www.ewtnnews.com/es/mundo/espana/carf-seminaristas-sacerdotes-becados-navidad": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/america/instituciones-pro-vida-y-cristianas-exclusion-bancaria": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/abuso-espiritual-obediencia-trampa-psicologica": "descartado_palabras",
-    "https://www.ewtnnews.com/es/vaticano/papa-leon-xiv-encuentro-con-ninos-italianos": "descartado_palabras"
+    "https://www.ewtnnews.com/es/vaticano/papa-leon-xiv-encuentro-con-ninos-italianos": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/san-giovanni-app-adoracion-santisimo": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/cardenal-rueda-invita-a-rezar-en-navidad-por-la-unidad-de-colombia": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/falsos-sacerdotes-enganar-catolicos-mexico": "descartado_palabras"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
@@ -2341,17 +2344,17 @@
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fa-KkT5tmsqU+q2EK5rdQFv/HGvtBM\""
+      "etag": "W/\"84fa-OK2vwEVzbhAW4YTRe2jtIkSGMco\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
-      "modified": "Fri, 18 Dec 2026 23:53:18 GMT"
+      "modified": "Sat, 19 Dec 2026 04:13:45 GMT"
     }
   },
   "pendientes": {},
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-18 23:53",
+    "ultima_pasada_utc": "2026-12-19 04:13",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
