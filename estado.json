@@ -2325,7 +2325,11 @@
     "https://www.ewtnnews.com/es/vaticano/papa-leon-xiv-encuentro-con-ninos-italianos": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/san-giovanni-app-adoracion-santisimo": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/america/cardenal-rueda-invita-a-rezar-en-navidad-por-la-unidad-de-colombia": "descartado_palabras",
-    "https://www.ewtnnews.com/es/mundo/america/falsos-sacerdotes-enganar-catolicos-mexico": "descartado_palabras"
+    "https://www.ewtnnews.com/es/mundo/america/falsos-sacerdotes-enganar-catolicos-mexico": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/oracion-mariana-para-el-sabado-anterior-a-la-navidad-2022": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/oracion-familiar-para-el-cuarto-domingo-de-adviento": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/cada-19-de-diciembre-se-celebra-al-beato-papa-urbano-v-impulsor-del-espiritu-misionero": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/nuevos-venerables-martires-iglesia-brasil": "procesado"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
@@ -2344,17 +2348,17 @@
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fa-AJJLa4r4haVSCmnkutwGcU8CTXY\""
+      "etag": "W/\"84fa-F67wJANU91/nxJjrj/sIPyTnVtA\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
-      "modified": "Sat, 19 Dec 2026 10:09:42 GMT"
+      "modified": "Sat, 19 Dec 2026 15:18:30 GMT"
     }
   },
   "pendientes": {},
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-19 10:09",
+    "ultima_pasada_utc": "2026-12-19 15:28",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
