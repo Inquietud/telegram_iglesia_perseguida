@@ -2335,7 +2335,8 @@
     "https://www.ewtnnews.com/es/mundo/america/obispo-arturo-gonzalez-amador-crisis-cuba": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/america/joven-venezolano-carceles-chavistas-fe": "descartado_palabras",
     "https://www.ewtnnews.com/es/vaticano/colegio-de-cardenales-nombramientos-del-papa-leon-xiv": "descartado_palabras",
-    "https://persecution.org/?p=4496827": "procesado"
+    "https://persecution.org/?p=4496827": "procesado",
+    "https://www.ewtnnews.com/es/mundo/africa/sacerdote-nigeriano-santo-rosario-en-medio-de-la-persecucion": "procesado"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
@@ -2343,8 +2344,8 @@
       "modified": "Fri, 18 Dec 2026 20:17:44 GMT"
     },
     "https://persecution.org/feed/": {
-      "etag": "W/\"5f86a2ada9871d8dbab5a3ebf957675f\"",
-      "modified": "Sat, 19 Dec 2026 22:15:23 GMT"
+      "etag": "\"26052104f3f658cb1faec3670cb83459\"",
+      "modified": "Sat, 19 Dec 2026 22:52:56 GMT"
     },
     "https://www.opendoorsuk.org/feed/": {
       "etag": "\"ab784f3c5b57a36c7cb858d7380364d0-gzip\"",
@@ -2354,17 +2355,17 @@
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fa-1l6+849HAe69t9ITgUycFHjbvl4\""
+      "etag": "W/\"84fa-0/MH8kEHNHIvu4HzKkR+xDHApLo\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
-      "modified": "Sat, 19 Dec 2026 22:20:43 GMT"
+      "modified": "Sun, 20 Dec 2026 01:07:59 GMT"
     }
   },
   "pendientes": {},
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-19 22:20",
+    "ultima_pasada_utc": "2026-12-20 01:15",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
