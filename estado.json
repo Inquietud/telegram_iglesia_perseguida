@@ -2342,7 +2342,9 @@
     "https://www.ewtnnews.com/es/mundo/cuarto-domingo-de-adviento": "descartado_palabras",
     "https://www.ewtnnews.com/es/vaticano/papa-leon-xiv-pide-una-caridad-inteligente-y-dinamica": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/medio-oriente/obispo-shomali-exhorta-a-peregrinar-a-tierra-santa": "descartado_palabras",
-    "https://www.ewtnnews.com/es/mundo/medio-oriente/cardenal-pizzaballa-nacimiento-viviente-navidad-gaza": "descartado_palabras"
+    "https://www.ewtnnews.com/es/mundo/medio-oriente/cardenal-pizzaballa-nacimiento-viviente-navidad-gaza": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/pescadores-italia-virgen-tradicion-fe": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/bebes-nacidos-vivos-tras-intentos-de-aborto-en-reino-unido": "descartado_palabras"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
@@ -2361,17 +2363,17 @@
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fa-5IpCYPSsbsmzkGiVLpGxp8FBbnc\""
+      "etag": "W/\"84fa-KF7sL4G1H23LemTknlRro6ds2ZA\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
-      "modified": "Sun, 20 Dec 2026 20:46:27 GMT"
+      "modified": "Sun, 20 Dec 2026 23:58:04 GMT"
     }
   },
   "pendientes": {},
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-20 20:45",
+    "ultima_pasada_utc": "2026-12-20 23:57",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
