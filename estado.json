@@ -2347,36 +2347,47 @@
     "https://www.ewtnnews.com/es/mundo/bebes-nacidos-vivos-tras-intentos-de-aborto-en-reino-unido": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/america/mons-juan-gabriel-diaz-ruiz-nuevo-arzobispo-de-santiago-de-cuba": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/espana/ayudantes-reyes-magos-juguetes-navidad": "descartado_palabras",
-    "https://www.ewtnnews.com/es/mundo/cada-21-de-diciembre-se-celebra-a-san-pedro-canisio-el-jesuita-que-anadio-un-verso-al-avemaria": "descartado_palabras"
+    "https://www.ewtnnews.com/es/mundo/cada-21-de-diciembre-se-celebra-a-san-pedro-canisio-el-jesuita-que-anadio-un-verso-al-avemaria": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/navidad-2024-6-paises-donde-no-se-celebra-oficialmente-la-fiesta-entre-ellos-uruguay": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/ley-ruta-lujan-papa-francisco": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/coronacion-virgen-carmen-100-anos": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/descubre-el-clasico-animado-de-disney-que-captura-el-autentico-espiritu-de-la-navidad": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/martires-reconocidos-papa-leon-xiv": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/leon-xiv-trabajadores-vaticano-fe": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/munilla-tentaciones-diablo-sacerdotes-influencers": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/arzobispo-japones-bomba-atomica-cristo": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/leon-xiv-lucha-abusos-esperanza": "descartado_palabras",
+    "https://persecution.org/?p=4496832": "procesado",
+    "https://morningstarnews.org/?p=18714": "procesado"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
-      "etag": "W/\"5f9ed5567968b573cd1aa56ad7656126\"",
-      "modified": "Fri, 18 Dec 2026 20:17:44 GMT"
+      "etag": "W/\"91168be879fb09fe1ac5fe456e776209\"",
+      "modified": "Mon, 21 Dec 2026 21:01:03 GMT"
     },
     "https://persecution.org/feed/": {
-      "etag": "\"26052104f3f658cb1faec3670cb83459\"",
-      "modified": "Sat, 19 Dec 2026 22:52:56 GMT"
+      "etag": "\"75d297800ffdc6fd83fbe5829a376788\"",
+      "modified": "Mon, 21 Dec 2026 19:18:35 GMT"
     },
     "https://www.opendoorsuk.org/feed/": {
-      "etag": "\"4dd09c628136e208b491d14b07fb6e81-gzip\"",
-      "modified": "Mon, 21 Dec 2026 12:57:27 GMT"
+      "etag": "\"b44c34191d6ae1c1dd2e6eb0c6c508e3-gzip\"",
+      "modified": "Mon, 21 Dec 2026 14:59:19 GMT"
     },
     "https://releaseinternational.org/feed/": {
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fa-4CC+kj3JFx4LuD4LqVcLOi8jpTg\""
+      "etag": "W/\"84fb-ZOikk3HyUfP5Ij/yai6V2sGpHEk\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
-      "modified": "Mon, 21 Dec 2026 13:19:47 GMT"
+      "modified": "Mon, 21 Dec 2026 21:45:56 GMT"
     }
   },
   "pendientes": {},
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-21 13:19",
+    "ultima_pasada_utc": "2026-12-21 21:46",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
@@ -2385,6 +2396,6 @@
     "updates_recibidos": 0,
     "pulsaciones": [],
     "mensajes": [],
-    "publicados_ultima_pasada": 1
+    "publicados_ultima_pasada": 2
   }
 }
