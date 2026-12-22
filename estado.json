@@ -2365,7 +2365,16 @@
     "https://persecution.org/?p=4496844": "procesado",
     "https://persecution.org/?p=4496840": "procesado",
     "https://persecution.org/?p=4496835": "procesado",
-    "https://www.ewtnnews.com/es/mundo/america/obispo-exiliado-nicaragua-dios-promesas": "descartado_palabras"
+    "https://www.ewtnnews.com/es/mundo/america/obispo-exiliado-nicaragua-dios-promesas": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/papa-nombra-arzobispo-sao-paulo": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/espana/martyrium-enciclopedia-online-martires-espana": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/leon-xiv-fusiona-pontificias-academias": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/jimmy-lai-hospitalizado-hong-kong": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/paz-dialogo-cuba-ayuda-humanitaria": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/cada-22-de-diciembre-se-celebra-a-santa-clotilde-patrona-de-los-huerfanos-y-de-las-familias": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/villancicos-idiomas-navidad-leon-xiv": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/ue-sanciones-gobiernos-persecucion-cristianos": "procesado",
+    "https://www.ewtnnews.com/es/mundo/decapitan-virgen-maria-ataques-bruselas": "procesado"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
@@ -2373,28 +2382,28 @@
       "modified": "Mon, 21 Dec 2026 21:01:03 GMT"
     },
     "https://persecution.org/feed/": {
-      "etag": "\"6a3e7d839beb50f719471673ff30840d\"",
-      "modified": "Mon, 21 Dec 2026 23:30:38 GMT"
+      "etag": "\"fc8d3c0f6d08d0ade24be28d6ad0be80\"",
+      "modified": "Tue, 22 Dec 2026 15:29:04 GMT"
     },
     "https://www.opendoorsuk.org/feed/": {
-      "etag": "\"b44c34191d6ae1c1dd2e6eb0c6c508e3-gzip\"",
-      "modified": "Mon, 21 Dec 2026 14:59:19 GMT"
+      "etag": "\"9549f25e23d9b590fae42195a3b7a7a6-gzip\"",
+      "modified": "Tue, 22 Dec 2026 13:15:02 GMT"
     },
     "https://releaseinternational.org/feed/": {
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fb-GRWSu+LEnahHkggH7orpUFNty4w\""
+      "etag": "W/\"84fb-Z9bo0yfydoIDFFHxOZUuIqFvKQ8\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
-      "modified": "Tue, 22 Dec 2026 09:55:09 GMT"
+      "modified": "Tue, 22 Dec 2026 17:21:32 GMT"
     }
   },
   "pendientes": {},
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-22 09:58",
+    "ultima_pasada_utc": "2026-12-22 17:30",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
@@ -2403,6 +2412,6 @@
     "updates_recibidos": 0,
     "pulsaciones": [],
     "mensajes": [],
-    "publicados_ultima_pasada": 3
+    "publicados_ultima_pasada": 2
   }
 }
