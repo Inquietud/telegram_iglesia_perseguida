@@ -2374,12 +2374,17 @@
     "https://www.ewtnnews.com/es/mundo/cada-22-de-diciembre-se-celebra-a-santa-clotilde-patrona-de-los-huerfanos-y-de-las-familias": "descartado_palabras",
     "https://www.ewtnnews.com/es/vaticano/villancicos-idiomas-navidad-leon-xiv": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/ue-sanciones-gobiernos-persecucion-cristianos": "procesado",
-    "https://www.ewtnnews.com/es/mundo/decapitan-virgen-maria-ataques-bruselas": "procesado"
+    "https://www.ewtnnews.com/es/mundo/decapitan-virgen-maria-ataques-bruselas": "procesado",
+    "https://www.ewtnnews.com/es/mundo/america/chile-unido-navidad-embarazo-maternidad": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/caritas-ecuador-respuesta-humanitaria-nino": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/iglesia-catolica-inundaciones-litoral-argentino": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/espana/felicitacion-navidad-prelado-opus-dei": "descartado_palabras",
+    "https://morningstarnews.org/?p=18723": "procesado"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
-      "etag": "W/\"91168be879fb09fe1ac5fe456e776209\"",
-      "modified": "Mon, 21 Dec 2026 21:01:03 GMT"
+      "etag": "W/\"234640c64fabc1699205f0e136d1e120\"",
+      "modified": "Tue, 22 Dec 2026 18:21:33 GMT"
     },
     "https://persecution.org/feed/": {
       "etag": "\"fc8d3c0f6d08d0ade24be28d6ad0be80\"",
@@ -2393,17 +2398,17 @@
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fb-Z9bo0yfydoIDFFHxOZUuIqFvKQ8\""
+      "etag": "W/\"84fb-wR6dx9l3Qtp53JvhvGbWRMmvp2U\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
-      "modified": "Tue, 22 Dec 2026 17:21:32 GMT"
+      "modified": "Tue, 22 Dec 2026 22:15:26 GMT"
     }
   },
   "pendientes": {},
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-22 17:30",
+    "ultima_pasada_utc": "2026-12-22 22:24",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
@@ -2412,6 +2417,6 @@
     "updates_recibidos": 0,
     "pulsaciones": [],
     "mensajes": [],
-    "publicados_ultima_pasada": 2
+    "publicados_ultima_pasada": 1
   }
 }
