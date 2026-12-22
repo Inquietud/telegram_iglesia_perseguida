@@ -2358,7 +2358,13 @@
     "https://www.ewtnnews.com/es/mundo/america/arzobispo-japones-bomba-atomica-cristo": "descartado_palabras",
     "https://www.ewtnnews.com/es/vaticano/leon-xiv-lucha-abusos-esperanza": "descartado_palabras",
     "https://persecution.org/?p=4496832": "procesado",
-    "https://morningstarnews.org/?p=18714": "procesado"
+    "https://morningstarnews.org/?p=18714": "procesado",
+    "https://www.ewtnnews.com/es/mundo/cadena-perpetua-asesino-basilica-niza": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/criminales-navidad-violencia-ninos-mexico": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/leon-xiv-kimi-antonelli-f1": "descartado_palabras",
+    "https://persecution.org/?p=4496844": "procesado",
+    "https://persecution.org/?p=4496840": "procesado",
+    "https://persecution.org/?p=4496835": "procesado"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
@@ -2366,8 +2372,8 @@
       "modified": "Mon, 21 Dec 2026 21:01:03 GMT"
     },
     "https://persecution.org/feed/": {
-      "etag": "\"75d297800ffdc6fd83fbe5829a376788\"",
-      "modified": "Mon, 21 Dec 2026 19:18:35 GMT"
+      "etag": "\"6a3e7d839beb50f719471673ff30840d\"",
+      "modified": "Mon, 21 Dec 2026 23:30:38 GMT"
     },
     "https://www.opendoorsuk.org/feed/": {
       "etag": "\"b44c34191d6ae1c1dd2e6eb0c6c508e3-gzip\"",
@@ -2377,17 +2383,17 @@
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fb-ZOikk3HyUfP5Ij/yai6V2sGpHEk\""
+      "etag": "W/\"84fb-E9ce9tWhB6zws3L/kSTFdczdupM\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
-      "modified": "Mon, 21 Dec 2026 21:45:56 GMT"
+      "modified": "Tue, 22 Dec 2026 02:51:25 GMT"
     }
   },
   "pendientes": {},
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-21 21:46",
+    "ultima_pasada_utc": "2026-12-22 02:55",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
@@ -2396,6 +2402,6 @@
     "updates_recibidos": 0,
     "pulsaciones": [],
     "mensajes": [],
-    "publicados_ultima_pasada": 2
+    "publicados_ultima_pasada": 3
   }
 }
