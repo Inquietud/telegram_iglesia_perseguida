@@ -2384,7 +2384,13 @@
     "https://www.ewtnnews.com/es/mundo/america/mensaje-cardenal-porras-venezuela-oscuridad": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/america/iglesia-peru-aluviones-huancavelica-puno": "procesado",
     "https://www.ewtnnews.com/es/mundo/america/chiclayo-papa-leon-feliz-navidad": "descartado_palabras",
-    "https://www.ewtnnews.com/es/vaticano/misioneros-digitales-navidad-encuentro-virtual": "descartado_palabras"
+    "https://www.ewtnnews.com/es/vaticano/misioneros-digitales-navidad-encuentro-virtual": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/acuerdo-vaticano-e-italia-formacion-de-religiosas-africanas-como-enfermeras": "descartado_palabras",
+    "https://www.ewtnnews.com/es/controversias/obispo-lourdes-cautela-supuesta-vidente": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/espana/munilla-denuncia-estafa-inteligencia-artificial": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/espana/ano-zero-estrena-espana-navidad": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/catequesis-audiencia-leon-xiv-navidad": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/leon-xiv-salvacion-busqueda-dios": "descartado_palabras"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
@@ -2403,17 +2409,17 @@
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fb-YS7JCMxBtMC8Ad9fciC/izyHoPY\""
+      "etag": "W/\"84fb-Y9PqQr7iLXsbBlPlFraogfx1M9o\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
-      "modified": "Wed, 23 Dec 2026 09:15:21 GMT"
+      "modified": "Wed, 23 Dec 2026 16:44:45 GMT"
     }
   },
   "pendientes": {},
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-23 09:15",
+    "ultima_pasada_utc": "2026-12-23 16:44",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
