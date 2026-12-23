@@ -2379,7 +2379,10 @@
     "https://www.ewtnnews.com/es/mundo/america/caritas-ecuador-respuesta-humanitaria-nino": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/america/iglesia-catolica-inundaciones-litoral-argentino": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/espana/felicitacion-navidad-prelado-opus-dei": "descartado_palabras",
-    "https://morningstarnews.org/?p=18723": "procesado"
+    "https://morningstarnews.org/?p=18723": "procesado",
+    "https://www.ewtnnews.com/es/mundo/america/artesanos-mexicanos-preservar-tradicion-nacimientos": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/mensaje-cardenal-porras-venezuela-oscuridad": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/iglesia-peru-aluviones-huancavelica-puno": "procesado"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
@@ -2398,17 +2401,17 @@
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fb-wR6dx9l3Qtp53JvhvGbWRMmvp2U\""
+      "etag": "W/\"84fb-ykwACJR3jK3b6VT370WrUBPWhxA\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
-      "modified": "Tue, 22 Dec 2026 22:15:26 GMT"
+      "modified": "Wed, 23 Dec 2026 02:39:09 GMT"
     }
   },
   "pendientes": {},
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-22 22:24",
+    "ultima_pasada_utc": "2026-12-23 02:47",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
