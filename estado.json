@@ -2390,16 +2390,25 @@
     "https://www.ewtnnews.com/es/mundo/espana/munilla-denuncia-estafa-inteligencia-artificial": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/espana/ano-zero-estrena-espana-navidad": "descartado_palabras",
     "https://www.ewtnnews.com/es/vaticano/catequesis-audiencia-leon-xiv-navidad": "descartado_palabras",
-    "https://www.ewtnnews.com/es/vaticano/leon-xiv-salvacion-busqueda-dios": "descartado_palabras"
+    "https://www.ewtnnews.com/es/vaticano/leon-xiv-salvacion-busqueda-dios": "descartado_palabras",
+    "https://persecution.org/?p=4496855": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/maria-middleton-posible-primera-santa-de-generacion-z": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/papa-leon-xiv-conversa-por-telefono-con-volodimir-zelenski": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/maraton-solidaria-paraguay-alimentos-inundados": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/obispo-alemania-nochebuena-personas-hogar": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/4-peliculas-catolicas-de-navidad-para-ninos": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/clint-eastwood-y-juan-pablo-ii": "descartado_palabras",
+    "https://morningstarnews.org/?p=18731": "procesado",
+    "https://persecution.org/?p=4496860": "procesado"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
-      "etag": "W/\"234640c64fabc1699205f0e136d1e120\"",
-      "modified": "Tue, 22 Dec 2026 18:21:33 GMT"
+      "etag": "W/\"3621b7aee6a43bc6c57cd7c1f999ce7f\"",
+      "modified": "Wed, 23 Dec 2026 20:40:23 GMT"
     },
     "https://persecution.org/feed/": {
-      "etag": "\"fc8d3c0f6d08d0ade24be28d6ad0be80\"",
-      "modified": "Tue, 22 Dec 2026 15:29:04 GMT"
+      "etag": "\"7a775dd287894b095eacd97eae0b4387\"",
+      "modified": "Wed, 23 Dec 2026 18:16:37 GMT"
     },
     "https://www.opendoorsuk.org/feed/": {
       "etag": "\"9549f25e23d9b590fae42195a3b7a7a6-gzip\"",
@@ -2409,17 +2418,17 @@
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fb-Y9PqQr7iLXsbBlPlFraogfx1M9o\""
+      "etag": "W/\"84fb-zfXoBj/USot8hzIg4AsSPR3ADdg\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
-      "modified": "Wed, 23 Dec 2026 16:44:45 GMT"
+      "modified": "Wed, 23 Dec 2026 21:26:36 GMT"
     }
   },
   "pendientes": {},
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-23 16:44",
+    "ultima_pasada_utc": "2026-12-23 21:39",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
@@ -2428,6 +2437,6 @@
     "updates_recibidos": 0,
     "pulsaciones": [],
     "mensajes": [],
-    "publicados_ultima_pasada": 1
+    "publicados_ultima_pasada": 2
   }
 }
