@@ -2406,7 +2406,10 @@
     "https://www.ewtnnews.com/es/mundo/america/nuevo-obispo-auxiliar-diocesis-boliviana-el-alto": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/sigue-en-vivo-las-celebraciones-del-papa-leon-xiv-por-la-navidad": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/oracion-para-bendecir-la-mesa-en-nochebuena-y-navidad": "descartado_palabras",
-    "https://www.ewtnnews.com/es/mundo/oracion-familiar-para-poner-al-nino-en-el-pesebre": "descartado_palabras"
+    "https://www.ewtnnews.com/es/mundo/oracion-familiar-para-poner-al-nino-en-el-pesebre": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/medio-oriente/navidad-en-belen": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/obispos-unidad-reconciliacion-paz-navidad": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/evangelizacion-arte-jovenes-navidad-lago": "descartado_palabras"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
@@ -2425,17 +2428,17 @@
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fb-pIk1gDY5/aXP7Bv8+SZRUeNDZho\""
+      "etag": "W/\"84fb-uDkXwXHYYkBKHcJIxeLFwFEgxlQ\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
-      "modified": "Thu, 24 Dec 2026 15:54:03 GMT"
+      "modified": "Thu, 24 Dec 2026 21:05:03 GMT"
     }
   },
   "pendientes": {},
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-24 15:57",
+    "ultima_pasada_utc": "2026-12-24 21:14",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
