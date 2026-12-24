@@ -2402,7 +2402,11 @@
     "https://persecution.org/?p=4496860": "procesado",
     "https://www.ewtnnews.com/es/mundo/america/alice-cooper-comparte-su-fe-con-ewtn-news": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/america/pareja-compromete-virgen-guadalupe-eucaristia": "descartado_palabras",
-    "https://www.ewtnnews.com/es/mundo/asia/aplicacion-china-registro-de-sacerdotes": "descartado_palabras"
+    "https://www.ewtnnews.com/es/mundo/asia/aplicacion-china-registro-de-sacerdotes": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/nuevo-obispo-auxiliar-diocesis-boliviana-el-alto": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/sigue-en-vivo-las-celebraciones-del-papa-leon-xiv-por-la-navidad": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/oracion-para-bendecir-la-mesa-en-nochebuena-y-navidad": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/oracion-familiar-para-poner-al-nino-en-el-pesebre": "descartado_palabras"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
@@ -2421,17 +2425,17 @@
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fb-9RQf8sYcQFsJcBhFJsXAQaae5C8\""
+      "etag": "W/\"84fb-pIk1gDY5/aXP7Bv8+SZRUeNDZho\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
-      "modified": "Thu, 24 Dec 2026 08:40:49 GMT"
+      "modified": "Thu, 24 Dec 2026 15:54:03 GMT"
     }
   },
   "pendientes": {},
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-24 08:41",
+    "ultima_pasada_utc": "2026-12-24 15:57",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
