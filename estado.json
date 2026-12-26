@@ -2423,12 +2423,17 @@
     "https://www.ewtnnews.com/es/mundo/patriarca-jerusalen-navidad-dios-historia": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/tregua-navidena-1914-realmente-sucedio": "descartado_palabras",
     "https://www.ewtnnews.com/es/vaticano/leon-xiv-martires-esperanza-conversion": "descartado_palabras",
-    "https://www.ewtnnews.com/es/mundo/cada-26-de-diciembre-se-celebra-a-san-esteban-protomartir-el-primero-que-dio-su-vida-por-cristo": "descartado_palabras"
+    "https://www.ewtnnews.com/es/mundo/cada-26-de-diciembre-se-celebra-a-san-esteban-protomartir-el-primero-que-dio-su-vida-por-cristo": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/obispos-venezuela-esperanza-paz-navidad": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/sacerdote-explica-rojo-misa": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/navidad-no-termina-nochebuena-arzobispo": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/papa-lamenta-muerte-cardenal-rigali": "descartado_palabras",
+    "https://morningstarnews.org/?p=18742": "procesado"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
-      "etag": "W/\"3621b7aee6a43bc6c57cd7c1f999ce7f\"",
-      "modified": "Wed, 23 Dec 2026 20:40:23 GMT"
+      "etag": "W/\"ed831f4b8a2c222c1499d0f5c10afa21\"",
+      "modified": "Sat, 26 Dec 2026 16:09:13 GMT"
     },
     "https://persecution.org/feed/": {
       "etag": "\"17f0661e3cbd7a191512619372cce429\"",
@@ -2442,25 +2447,23 @@
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fb-Q68DeRI7H5AXycp6hbzG8bQWJfE\""
+      "etag": "W/\"84fb-oYH02oqnStwhuthgwtMvzVbO8GQ\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
-      "modified": "Sat, 26 Dec 2026 14:02:06 GMT"
+      "modified": "Sat, 26 Dec 2026 18:57:26 GMT"
     }
   },
   "pendientes": {},
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-26 14:14",
+    "ultima_pasada_utc": "2026-12-26 18:57",
     "en_cola_al_empezar": 0,
-    "tipos_permitidos": [
-      "message",
-      "callback_query"
-    ],
+    "tipos_permitidos": "todos",
     "updates_recibidos": 0,
     "pulsaciones": [],
     "mensajes": [],
-    "publicados_ultima_pasada": 1
+    "publicados_ultima_pasada": 1,
+    "ultimo_error_telegram": "getWebhookInfo: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   }
 }
