@@ -2440,7 +2440,7 @@
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fb-uO+7b7T11eqprUFSLe+xiznw/ms\""
+      "etag": "W/\"84fb-XG2I2NJB8w5pnezagL9x+wHb2tk\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
       "modified": "Fri, 25 Dec 2026 20:54:11 GMT"
@@ -2450,7 +2450,7 @@
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-25 20:54",
+    "ultima_pasada_utc": "2026-12-26 00:59",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
