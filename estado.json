@@ -2421,7 +2421,9 @@
     "https://www.ewtnnews.com/es/vaticano/papa-navidad-fragilidad-nino-jesus": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/america/sacerdote-cubano-navidad-pueblo-cansado": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/patriarca-jerusalen-navidad-dios-historia": "descartado_palabras",
-    "https://www.ewtnnews.com/es/mundo/tregua-navidena-1914-realmente-sucedio": "descartado_palabras"
+    "https://www.ewtnnews.com/es/mundo/tregua-navidena-1914-realmente-sucedio": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/leon-xiv-martires-esperanza-conversion": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/cada-26-de-diciembre-se-celebra-a-san-esteban-protomartir-el-primero-que-dio-su-vida-por-cristo": "descartado_palabras"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
@@ -2440,17 +2442,17 @@
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fb-K2kYT+NBaxZEydItNnhsbgXcEBE\""
+      "etag": "W/\"84fb-Q68DeRI7H5AXycp6hbzG8bQWJfE\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
-      "modified": "Sat, 26 Dec 2026 07:02:55 GMT"
+      "modified": "Sat, 26 Dec 2026 14:02:06 GMT"
     }
   },
   "pendientes": {},
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-26 07:10",
+    "ultima_pasada_utc": "2026-12-26 14:14",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
