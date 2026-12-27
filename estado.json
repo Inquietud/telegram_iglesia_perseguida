@@ -2429,7 +2429,9 @@
     "https://www.ewtnnews.com/es/mundo/america/navidad-no-termina-nochebuena-arzobispo": "descartado_palabras",
     "https://www.ewtnnews.com/es/vaticano/papa-lamenta-muerte-cardenal-rigali": "descartado_palabras",
     "https://morningstarnews.org/?p=18742": "procesado",
-    "https://www.ewtnnews.com/es/mundo/america/baez-navidad-dios-tinieblas-nicaragua": "descartado_palabras"
+    "https://www.ewtnnews.com/es/mundo/america/baez-navidad-dios-tinieblas-nicaragua": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/liberacion-presos-politicos-reforma-judicial": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/turbas-atacan-cristianos-navidad-india": "procesado"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
@@ -2448,17 +2450,17 @@
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fb-fnJfpzw/HkuzDrOXJ1xJAUk6IPc\""
+      "etag": "W/\"84fb-ZufvHrhdzEWbnqxlmk7E19fHFDk\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
-      "modified": "Sat, 26 Dec 2026 22:31:02 GMT"
+      "modified": "Sun, 27 Dec 2026 01:52:22 GMT"
     }
   },
   "pendientes": {},
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-26 22:42",
+    "ultima_pasada_utc": "2026-12-27 01:58",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
