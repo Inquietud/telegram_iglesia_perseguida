@@ -2438,7 +2438,15 @@
     "https://www.ewtnnews.com/es/mundo/carmelitas-singapur-clausuran-doble-jubileo": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/alvarez-exiliados-nicaragua-navidad-roma": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/america/familia-reza-unida-iglesia-domestica": "descartado_palabras",
-    "https://www.ewtnnews.com/es/mundo/bautismo-navidad-cambio-historia-francia": "descartado_palabras"
+    "https://www.ewtnnews.com/es/mundo/bautismo-navidad-cambio-historia-francia": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/liberacion-dictadura-cubana-pueblo-escudo": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/vaticano-papa-leon-xiv-cuba": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/espana/cristianos-santos-lugares-seran-museos": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/cada-28-de-diciembre-se-celebra-a-los-santos-inocentes-los-ninos-sacrificados-por-cristo": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/max-chow-chow-palacio-apostolico": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/estados-unidos-lanza-ataque-cuba": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/bombardeo-ataque-eeuu-cuba": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/sacerdote-cuba-ataque-estados-unidos": "procesado"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
@@ -2450,24 +2458,24 @@
       "modified": "Fri, 25 Dec 2026 00:31:56 GMT"
     },
     "https://www.opendoorsuk.org/feed/": {
-      "etag": "\"b8b5b4b11bb7a3b4e7405c11004a8438-gzip\"",
-      "modified": "Sun, 27 Dec 2026 22:26:53 GMT"
+      "etag": "\"fa1c4d8e1f3b8e6131b144fe91ab0d6a-gzip\"",
+      "modified": "Mon, 28 Dec 2026 10:18:34 GMT"
     },
     "https://releaseinternational.org/feed/": {
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fb-KMMvYBGzZNMbDgyWNUx8++YHOJI\""
+      "etag": "W/\"84fb-8B7N+tOTjmT8EDBi6LtV4G+d0Ko\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
-      "modified": "Mon, 28 Dec 2026 06:01:25 GMT"
+      "modified": "Mon, 28 Dec 2026 16:17:15 GMT"
     }
   },
   "pendientes": {},
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-28 06:01",
+    "ultima_pasada_utc": "2026-12-28 16:23",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
