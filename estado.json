@@ -2456,7 +2456,9 @@
     "https://www.ewtnnews.com/es/mundo/america/claudio-castricone-obispo-oran-argentina": "descartado_palabras",
     "https://persecution.org/?p=4496868": "procesado",
     "https://www.ewtnnews.com/es/mundo/america/obispos-cuba-bienestar-pueblo-cubano": "procesado",
-    "https://www.ewtnnews.com/es/mundo/mozambique-34-cristianos-secuestrados-decapitados": "procesado"
+    "https://www.ewtnnews.com/es/mundo/mozambique-34-cristianos-secuestrados-decapitados": "procesado",
+    "https://www.ewtnnews.com/es/mundo/vietnam-papa-leon-control-estatal": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/religiosa-hospicio-lituania-premio-vaticano": "descartado_palabras"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
@@ -2475,7 +2477,7 @@
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fb-z+Tyyb/+xOSTIfyWKfg2hcX/568\""
+      "etag": "W/\"84fb-/IR3L6wMFeb7Mr+rgYfDtfYlkGw\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
       "modified": "Mon, 28 Dec 2026 16:17:15 GMT"
@@ -2485,7 +2487,7 @@
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-29 00:43",
+    "ultima_pasada_utc": "2026-12-29 07:44",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
