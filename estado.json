@@ -2446,7 +2446,17 @@
     "https://www.ewtnnews.com/es/vaticano/max-chow-chow-palacio-apostolico": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/america/estados-unidos-lanza-ataque-cuba": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/america/bombardeo-ataque-eeuu-cuba": "descartado_palabras",
-    "https://www.ewtnnews.com/es/mundo/america/sacerdote-cuba-ataque-estados-unidos": "procesado"
+    "https://www.ewtnnews.com/es/mundo/america/sacerdote-cuba-ataque-estados-unidos": "procesado",
+    "https://www.ewtnnews.com/es/mundo/america/claves-crisis-estados-unidos-cuba": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/leon-xiv-obispo-africano-canada": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/paz-dignidad-libertad-cuba-mexico": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/uruguayos-visita-papa-leon-xiv": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/fin-tirania-cuba-libertad-nicaragua": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/jesucristo-invitacion-papa-jovenes-europeos": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/claudio-castricone-obispo-oran-argentina": "descartado_palabras",
+    "https://persecution.org/?p=4496868": "procesado",
+    "https://www.ewtnnews.com/es/mundo/america/obispos-cuba-bienestar-pueblo-cubano": "procesado",
+    "https://www.ewtnnews.com/es/mundo/mozambique-34-cristianos-secuestrados-decapitados": "procesado"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
@@ -2454,8 +2464,8 @@
       "modified": "Sat, 26 Dec 2026 16:09:13 GMT"
     },
     "https://persecution.org/feed/": {
-      "etag": "\"17f0661e3cbd7a191512619372cce429\"",
-      "modified": "Fri, 25 Dec 2026 00:31:56 GMT"
+      "etag": "\"68323732283714c2d6429f2de7d3d98c\"",
+      "modified": "Mon, 28 Dec 2026 18:03:08 GMT"
     },
     "https://www.opendoorsuk.org/feed/": {
       "etag": "\"fa1c4d8e1f3b8e6131b144fe91ab0d6a-gzip\"",
@@ -2465,7 +2475,7 @@
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fb-8B7N+tOTjmT8EDBi6LtV4G+d0Ko\""
+      "etag": "W/\"84fb-z+Tyyb/+xOSTIfyWKfg2hcX/568\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
       "modified": "Mon, 28 Dec 2026 16:17:15 GMT"
@@ -2475,7 +2485,7 @@
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-28 16:23",
+    "ultima_pasada_utc": "2026-12-29 00:43",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
@@ -2484,7 +2494,7 @@
     "updates_recibidos": 0,
     "pulsaciones": [],
     "mensajes": [],
-    "publicados_ultima_pasada": 1,
+    "publicados_ultima_pasada": 3,
     "ultimo_error_telegram": "getWebhookInfo: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   }
 }
