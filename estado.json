@@ -2475,7 +2475,17 @@
     "https://www.ewtnnews.com/es/vaticano/animales-papas-leopardo-loro-elefante": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/america/fallece-cardenal-felipe-arizmendi-esquivel": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/america/arzobispo-miami-crisis-cuba-sangre": "descartado_palabras",
-    "https://www.ewtnnews.com/es/mundo/arzobispo-mozambique-cristianos-blanco-ataques": "procesado"
+    "https://www.ewtnnews.com/es/mundo/arzobispo-mozambique-cristianos-blanco-ataques": "procesado",
+    "https://www.ewtnnews.com/es/mundo/disparar-sacerdote-catolico-goa-apagon": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/leon-xiv-elogia-cardenal-herranz": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/beatos-venerables-catolicos-2026-americas": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/milei-dialogo-obispos-labor-social": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/intenciones-oracion-papa-leon-xiv": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/papa-muerte-cardenal-arizmendi": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/europa/ano-nuevo-supersticiones-adulterio-espiritual-alerta-exorcista": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/el-papa-leon-xiv-acepta-renuncia-del-cardenal-de-rabat-investigado-por-presuntos-abusos": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/oracion-para-despedir-el-ano-que-termina-y-recibir-el-ano-nuevo": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/catequesis-leon-identidad-mision-sacerdotes": "descartado_palabras"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
@@ -2494,7 +2504,7 @@
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fb-DqNEl7AzKr3gpuUjHSWI4yk0lUQ\""
+      "etag": "W/\"84fb-zYjuzgJW69gsqQ1eDsX0M6stMyo\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
       "modified": "Wed, 30 Dec 2026 02:34:52 GMT"
@@ -2504,7 +2514,7 @@
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-30 09:58",
+    "ultima_pasada_utc": "2026-12-30 17:36",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
