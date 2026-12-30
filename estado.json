@@ -2469,7 +2469,13 @@
     "https://www.ewtnnews.com/es/mundo/america/diocesis-california-dispensa-misa-enero": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/america/obispos-argentinos-oracion-cuba-bienestar": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/espana/hakuna-construye-maternidad-burundi": "descartado_palabras",
-    "https://www.ewtnnews.com/es/mundo/america/testimonio-sacerdote-cuba-ataque-eeuu": "procesado"
+    "https://www.ewtnnews.com/es/mundo/america/testimonio-sacerdote-cuba-ataque-eeuu": "procesado",
+    "https://www.ewtnnews.com/es/mundo/america/parroco-cubano-tension-ataque-habana": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/formosa-oracion-virgen-rio-paraguay": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/animales-papas-leopardo-loro-elefante": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/fallece-cardenal-felipe-arizmendi-esquivel": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/arzobispo-miami-crisis-cuba-sangre": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/arzobispo-mozambique-cristianos-blanco-ataques": "procesado"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
@@ -2488,17 +2494,17 @@
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"84fb-gsAJc0UKMCVtYRGo6JNdZHBsb5E\""
+      "etag": "W/\"84fb-HXhkMM0j1eZdXdqRLc5vQxfNSoY\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
-      "modified": "Tue, 29 Dec 2026 15:49:00 GMT"
+      "modified": "Wed, 30 Dec 2026 02:34:52 GMT"
     }
   },
   "pendientes": {},
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-29 22:09",
+    "ultima_pasada_utc": "2026-12-30 02:44",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
