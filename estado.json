@@ -2496,7 +2496,9 @@
     "https://www.ewtnnews.com/es/mundo/america/tres-compromisos-iglesia-catolica-2027": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/canciones-en-clave-de-fe-para-recibir-el-ano-nuevo-con-alegria": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/america/guatemala-jubilar-compostelano-2027-indulgencias": "descartado_palabras",
-    "https://www.ewtnnews.com/es/mundo/incendio-parroquia-catolica-lyon-sospechosos": "procesado"
+    "https://www.ewtnnews.com/es/mundo/incendio-parroquia-catolica-lyon-sospechosos": "procesado",
+    "https://www.ewtnnews.com/es/mundo/el-ultimo-dia-del-ano-recordamos-a-san-silvestre-el-primer-papa-administrador": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/8-historias-que-hicieron-de-2025-un-verdadero-ano-de-esperanza": "descartado_palabras"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
@@ -2515,7 +2517,7 @@
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"8531-ZYu6EBTDs6s5m06bQIJhFDlo7f0\""
+      "etag": "W/\"8531-e7kuGxvkt+OMRll/xCore2Kwuo4\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
       "modified": "Wed, 30 Dec 2026 22:57:58 GMT"
@@ -2525,7 +2527,7 @@
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-31 03:36",
+    "ultima_pasada_utc": "2026-12-31 11:36",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
