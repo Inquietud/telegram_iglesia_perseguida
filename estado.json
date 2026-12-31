@@ -2490,7 +2490,13 @@
     "https://www.ewtnnews.com/es/mundo/america/intenciones-oracion-iglesia-chile-2027": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/america/obispos-chile-unen-oraciones-cuba": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/abstinencia-carne-viernes-enero-excepcion": "descartado_palabras",
-    "https://www.ewtnnews.com/es/mundo/condena-asesinato-30-cristianos-mozambique": "procesado"
+    "https://www.ewtnnews.com/es/mundo/condena-asesinato-30-cristianos-mozambique": "procesado",
+    "https://www.ewtnnews.com/es/mundo/america/sacerdote-rituales-supersticiosos-ano-nuevo": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/las-10-noticias-mas-leidas-de-2026": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/tres-compromisos-iglesia-catolica-2027": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/canciones-en-clave-de-fe-para-recibir-el-ano-nuevo-con-alegria": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/guatemala-jubilar-compostelano-2027-indulgencias": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/incendio-parroquia-catolica-lyon-sospechosos": "procesado"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
@@ -2509,7 +2515,7 @@
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"8531-cTZORZ+Snx38SvH/FStIoH54WqU\""
+      "etag": "W/\"8531-ZYu6EBTDs6s5m06bQIJhFDlo7f0\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
       "modified": "Wed, 30 Dec 2026 22:57:58 GMT"
@@ -2519,7 +2525,7 @@
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-30 22:58",
+    "ultima_pasada_utc": "2026-12-31 03:36",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
