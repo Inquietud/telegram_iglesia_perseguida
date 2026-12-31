@@ -2498,16 +2498,21 @@
     "https://www.ewtnnews.com/es/mundo/america/guatemala-jubilar-compostelano-2027-indulgencias": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/incendio-parroquia-catolica-lyon-sospechosos": "procesado",
     "https://www.ewtnnews.com/es/mundo/el-ultimo-dia-del-ano-recordamos-a-san-silvestre-el-primer-papa-administrador": "descartado_palabras",
-    "https://www.ewtnnews.com/es/mundo/8-historias-que-hicieron-de-2025-un-verdadero-ano-de-esperanza": "descartado_palabras"
+    "https://www.ewtnnews.com/es/mundo/8-historias-que-hicieron-de-2025-un-verdadero-ano-de-esperanza": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/homilia-papa-leon-xiv-visperas-santa-maria-madre-dios": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/concluye-2026-leon-xiv-nino-jesus-maria": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/espana/ano-santo-compostelano-2027-peregrinos-leon-xiv": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/obten-indulgencia-plenaria-para-el-cierre-del-ano-y-el-inicio-de-2025": "descartado_palabras",
+    "https://morningstarnews.org/?p=18761": "procesado"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
-      "etag": "W/\"ed831f4b8a2c222c1499d0f5c10afa21\"",
-      "modified": "Sat, 26 Dec 2026 16:09:13 GMT"
+      "etag": "W/\"12fccf8ff5bfc0dc2ce0c9720b9615eb\"",
+      "modified": "Thu, 31 Dec 2026 17:56:39 GMT"
     },
     "https://persecution.org/feed/": {
-      "etag": "\"68323732283714c2d6429f2de7d3d98c\"",
-      "modified": "Mon, 28 Dec 2026 18:03:08 GMT"
+      "etag": "\"996257b866825e605f0d1d19dd932317\"",
+      "modified": "Thu, 31 Dec 2026 18:26:13 GMT"
     },
     "https://www.opendoorsuk.org/feed/": {
       "etag": "\"fa1c4d8e1f3b8e6131b144fe91ab0d6a-gzip\"",
@@ -2517,17 +2522,17 @@
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"8531-e7kuGxvkt+OMRll/xCore2Kwuo4\""
+      "etag": "W/\"8531-NDJDX1era5snbbQLCWNc3WrVTco\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
-      "modified": "Wed, 30 Dec 2026 22:57:58 GMT"
+      "modified": "Thu, 31 Dec 2026 18:58:21 GMT"
     }
   },
   "pendientes": {},
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-31 11:36",
+    "ultima_pasada_utc": "2026-12-31 19:01",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
