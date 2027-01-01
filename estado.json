@@ -2511,7 +2511,11 @@
     "https://www.ewtnnews.com/es/mundo/hoy-la-iglesia-celebra-la-jornada-mundial-de-la-paz-2025": "descartado_palabras",
     "https://www.ewtnnews.com/es/vaticano/papa-imitar-virgen-maria-esperar": "descartado_palabras",
     "https://www.ewtnnews.com/es/vaticano/papa-salvacion-lucha-esclavitudes-actuales": "descartado_palabras",
-    "https://www.ewtnnews.com/es/vaticano/papa-ataques-cristianos-mozambique": "procesado"
+    "https://www.ewtnnews.com/es/vaticano/papa-ataques-cristianos-mozambique": "procesado",
+    "https://www.ewtnnews.com/es/mundo/america/armar-set-lego-sagrada-familia": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/calendario-2027-acn-misionero-leon-xiv": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/america/iglesia-mexico-epifania-3-enero": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/hoy-se-celebra-la-solemnidad-de-maria-santisima-madre-de-dios": "descartado_palabras"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
@@ -2530,7 +2534,7 @@
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"8531-ybC286LxZZqC062YjXGBNO+x0q8\""
+      "etag": "W/\"8531-Emzx+nQhxJeoPMOq+9ZjspmHsNQ\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
       "modified": "Fri, 01 Jan 2027 00:15:22 GMT"
@@ -2540,7 +2544,7 @@
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2027-01-01 15:59",
+    "ultima_pasada_utc": "2027-01-01 22:09",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
