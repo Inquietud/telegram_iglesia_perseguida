@@ -2506,7 +2506,12 @@
     "https://morningstarnews.org/?p=18761": "procesado",
     "https://www.ewtnnews.com/es/mundo/gallagher-aun-mucho-aprender-joseph-ratzinger": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/europa/carta-navidad-benedicto-xvi-1934": "descartado_palabras",
-    "https://www.ewtnnews.com/es/mundo/misioneros-pastorales-asesinados-2026-america": "procesado"
+    "https://www.ewtnnews.com/es/mundo/misioneros-pastorales-asesinados-2026-america": "procesado",
+    "https://www.ewtnnews.com/es/mundo/europa/panico-francia-evacuar-catedral-estrasburgo": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/hoy-la-iglesia-celebra-la-jornada-mundial-de-la-paz-2025": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/papa-imitar-virgen-maria-esperar": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/papa-salvacion-lucha-esclavitudes-actuales": "descartado_palabras",
+    "https://www.ewtnnews.com/es/vaticano/papa-ataques-cristianos-mozambique": "procesado"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
@@ -2525,7 +2530,7 @@
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"8531-8r8gK+qsvx/g8L+/aJOvv9OB28E\""
+      "etag": "W/\"8531-ybC286LxZZqC062YjXGBNO+x0q8\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
       "modified": "Fri, 01 Jan 2027 00:15:22 GMT"
@@ -2535,7 +2540,7 @@
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2027-01-01 07:26",
+    "ultima_pasada_utc": "2027-01-01 15:59",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
