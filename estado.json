@@ -2503,7 +2503,10 @@
     "https://www.ewtnnews.com/es/vaticano/concluye-2026-leon-xiv-nino-jesus-maria": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/espana/ano-santo-compostelano-2027-peregrinos-leon-xiv": "descartado_palabras",
     "https://www.ewtnnews.com/es/mundo/obten-indulgencia-plenaria-para-el-cierre-del-ano-y-el-inicio-de-2025": "descartado_palabras",
-    "https://morningstarnews.org/?p=18761": "procesado"
+    "https://morningstarnews.org/?p=18761": "procesado",
+    "https://www.ewtnnews.com/es/mundo/gallagher-aun-mucho-aprender-joseph-ratzinger": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/europa/carta-navidad-benedicto-xvi-1934": "descartado_palabras",
+    "https://www.ewtnnews.com/es/mundo/misioneros-pastorales-asesinados-2026-america": "procesado"
   },
   "cache": {
     "https://morningstarnews.org/feed/": {
@@ -2522,17 +2525,17 @@
       "modified": "Tue, 30 Jun 2026 23:00:52 GMT"
     },
     "https://www.persecution.com/feed/": {
-      "etag": "W/\"8531-NDJDX1era5snbbQLCWNc3WrVTco\""
+      "etag": "W/\"8531-dnP4EqtXFNrEDJ/gBBURSqLhXck\""
     },
     "https://www.aciprensa.com/rss/noticias.xml": {
-      "modified": "Thu, 31 Dec 2026 18:58:21 GMT"
+      "modified": "Fri, 01 Jan 2027 00:15:22 GMT"
     }
   },
   "pendientes": {},
   "editando": null,
   "diagnostico": {
     "webhook": "ninguno",
-    "ultima_pasada_utc": "2026-12-31 19:01",
+    "ultima_pasada_utc": "2027-01-01 00:21",
     "en_cola_al_empezar": 0,
     "tipos_permitidos": [
       "message",
